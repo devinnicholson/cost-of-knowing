@@ -1,0 +1,2130 @@
+[
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      2
+    ],
+    "family": "pure",
+    "costs": {
+      "optimal": {
+        "fraction": "69/2",
+        "value": 34.5
+      },
+      "posterior_index": {
+        "fraction": "42",
+        "value": 42.0
+      },
+      "finite_population_optimism": {
+        "fraction": "69/2",
+        "value": 34.5
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "36",
+        "value": 36.0
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "35",
+        "value": 35.0
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "161/4",
+        "value": 40.25
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "161/4",
+        "value": 40.25
+      },
+      "one_step_rollout": {
+        "fraction": "35",
+        "value": 35.0
+      },
+      "two_step_rollout": {
+        "fraction": "69/2",
+        "value": 34.5
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.009648332837969065,
+      "posterior_index": 6.04577362537384e-05,
+      "finite_population_optimism": 0.00020537525415420532,
+      "fixed_pilot_1_completed": 0.00021295901387929916,
+      "fixed_pilot_1_deferred": 0.00018812529742717743,
+      "fixed_pilot_2_completed": 0.00014649983495473862,
+      "fixed_pilot_2_deferred": 0.00019650021567940712,
+      "one_step_rollout": 0.0015009590424597263,
+      "two_step_rollout": 0.0025802915915846825
+    },
+    "best_control": "finite_population_optimism",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 676,
+    "elapsed_seconds": 0.014823750127106905
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      2
+    ],
+    "family": "uniform_count",
+    "costs": {
+      "optimal": {
+        "fraction": "1417/36",
+        "value": 39.361111111111114
+      },
+      "posterior_index": {
+        "fraction": "42",
+        "value": 42.0
+      },
+      "finite_population_optimism": {
+        "fraction": "43",
+        "value": 43.0
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "1435/36",
+        "value": 39.861111111111114
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "1423/36",
+        "value": 39.52777777777778
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "331/8",
+        "value": 41.375
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "331/8",
+        "value": 41.375
+      },
+      "one_step_rollout": {
+        "fraction": "1423/36",
+        "value": 39.52777777777778
+      },
+      "two_step_rollout": {
+        "fraction": "1417/36",
+        "value": 39.361111111111114
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.019032625015825033,
+      "posterior_index": 7.833307608962059e-05,
+      "finite_population_optimism": 0.0008195419795811176,
+      "fixed_pilot_1_completed": 0.0006710421293973923,
+      "fixed_pilot_1_deferred": 0.0007012924179434776,
+      "fixed_pilot_2_completed": 0.0004947502166032791,
+      "fixed_pilot_2_deferred": 0.0006800000555813313,
+      "one_step_rollout": 0.0047517502680420876,
+      "two_step_rollout": 0.00726812519133091
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 1225,
+    "elapsed_seconds": 0.0345661249011755
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      2
+    ],
+    "family": "interior",
+    "costs": {
+      "optimal": {
+        "fraction": "115/3",
+        "value": 38.333333333333336
+      },
+      "posterior_index": {
+        "fraction": "42",
+        "value": 42.0
+      },
+      "finite_population_optimism": {
+        "fraction": "691/18",
+        "value": 38.388888888888886
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "79/2",
+        "value": 39.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "77/2",
+        "value": 38.5
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "1489/36",
+        "value": 41.361111111111114
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "1441/36",
+        "value": 40.02777777777778
+      },
+      "one_step_rollout": {
+        "fraction": "77/2",
+        "value": 38.5
+      },
+      "two_step_rollout": {
+        "fraction": "115/3",
+        "value": 38.333333333333336
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.014313249848783016,
+      "posterior_index": 6.041675806045532e-05,
+      "finite_population_optimism": 0.0005269157700240612,
+      "fixed_pilot_1_completed": 0.0004519997164607048,
+      "fixed_pilot_1_deferred": 0.0004901671782135963,
+      "fixed_pilot_2_completed": 0.0003255000337958336,
+      "fixed_pilot_2_deferred": 0.0004142923280596733,
+      "one_step_rollout": 0.0034785419702529907,
+      "two_step_rollout": 0.004789833445101976
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 900,
+    "elapsed_seconds": 0.024896500166505575
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      2
+    ],
+    "family": "threshold",
+    "costs": {
+      "optimal": {
+        "fraction": "281/9",
+        "value": 31.22222222222222
+      },
+      "posterior_index": {
+        "fraction": "587/18",
+        "value": 32.611111111111114
+      },
+      "finite_population_optimism": {
+        "fraction": "587/18",
+        "value": 32.611111111111114
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "67/2",
+        "value": 33.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "197/6",
+        "value": 32.833333333333336
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "304/9",
+        "value": 33.77777777777778
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "286/9",
+        "value": 31.77777777777778
+      },
+      "one_step_rollout": {
+        "fraction": "94/3",
+        "value": 31.333333333333332
+      },
+      "two_step_rollout": {
+        "fraction": "569/18",
+        "value": 31.61111111111111
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.013077499810606241,
+      "posterior_index": 0.0004097502678632736,
+      "finite_population_optimism": 0.00047574983909726143,
+      "fixed_pilot_1_completed": 0.0004130830056965351,
+      "fixed_pilot_1_deferred": 0.0004043746739625931,
+      "fixed_pilot_2_completed": 0.00033395783975720406,
+      "fixed_pilot_2_deferred": 0.0004182499833405018,
+      "one_step_rollout": 0.0023912498727440834,
+      "two_step_rollout": 0.005204707849770784
+    },
+    "best_control": "one_step_rollout",
+    "relative_gap": {
+      "fraction": "1/282",
+      "value": 0.0035460992907801418
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "T",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 841,
+    "elapsed_seconds": 0.023171791806817055
+  },
+  {
+    "sizes": [
+      2,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "pure",
+    "costs": {
+      "optimal": {
+        "fraction": "89/2",
+        "value": 44.5
+      },
+      "posterior_index": {
+        "fraction": "49",
+        "value": 49.0
+      },
+      "finite_population_optimism": {
+        "fraction": "45",
+        "value": 45.0
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "189/4",
+        "value": 47.25
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "181/4",
+        "value": 45.25
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "101/2",
+        "value": 50.5
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "101/2",
+        "value": 50.5
+      },
+      "one_step_rollout": {
+        "fraction": "179/4",
+        "value": 44.75
+      },
+      "two_step_rollout": {
+        "fraction": "89/2",
+        "value": 44.5
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.008155041839927435,
+      "posterior_index": 8.829217404127121e-05,
+      "finite_population_optimism": 0.00023925025016069412,
+      "fixed_pilot_1_completed": 0.00023816712200641632,
+      "fixed_pilot_1_deferred": 0.00020841695368289948,
+      "fixed_pilot_2_completed": 0.00017424998804926872,
+      "fixed_pilot_2_deferred": 0.00016679195687174797,
+      "one_step_rollout": 0.0012735840864479542,
+      "two_step_rollout": 0.0022027497179806232
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        1
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        1
+      ],
+      "two_step_rollout": [
+        "T",
+        1
+      ]
+    },
+    "status": "complete",
+    "states": 585,
+    "elapsed_seconds": 0.012796875089406967
+  },
+  {
+    "sizes": [
+      2,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "uniform_count",
+    "costs": {
+      "optimal": {
+        "fraction": "17701/360",
+        "value": 49.169444444444444
+      },
+      "posterior_index": {
+        "fraction": "1019/20",
+        "value": 50.95
+      },
+      "finite_population_optimism": {
+        "fraction": "307/6",
+        "value": 51.166666666666664
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "1029/20",
+        "value": 51.45
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "2977/60",
+        "value": 49.61666666666667
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "3107/60",
+        "value": 51.78333333333333
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "3047/60",
+        "value": 50.78333333333333
+      },
+      "one_step_rollout": {
+        "fraction": "1967/40",
+        "value": 49.175
+      },
+      "two_step_rollout": {
+        "fraction": "17701/360",
+        "value": 49.169444444444444
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.01668508304283023,
+      "posterior_index": 0.00021429220214486122,
+      "finite_population_optimism": 0.000807375181466341,
+      "fixed_pilot_1_completed": 0.0008588330820202827,
+      "fixed_pilot_1_deferred": 0.0008415416814386845,
+      "fixed_pilot_2_completed": 0.0005721668712794781,
+      "fixed_pilot_2_deferred": 0.0006797919049859047,
+      "one_step_rollout": 0.00497737480327487,
+      "two_step_rollout": 0.006912250071763992
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        1
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        1
+      ],
+      "two_step_rollout": [
+        "T",
+        1
+      ]
+    },
+    "status": "complete",
+    "states": 1050,
+    "elapsed_seconds": 0.03260324988514185
+  },
+  {
+    "sizes": [
+      2,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "interior",
+    "costs": {
+      "optimal": {
+        "fraction": "177/4",
+        "value": 44.25
+      },
+      "posterior_index": {
+        "fraction": "191/4",
+        "value": 47.75
+      },
+      "finite_population_optimism": {
+        "fraction": "189/4",
+        "value": 47.25
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "97/2",
+        "value": 48.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "45",
+        "value": 45.0
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "203/4",
+        "value": 50.75
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "189/4",
+        "value": 47.25
+      },
+      "one_step_rollout": {
+        "fraction": "179/4",
+        "value": 44.75
+      },
+      "two_step_rollout": {
+        "fraction": "179/4",
+        "value": 44.75
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.009969041217118502,
+      "posterior_index": 0.00016741687431931496,
+      "finite_population_optimism": 0.0002654171548783779,
+      "fixed_pilot_1_completed": 0.00039499998092651367,
+      "fixed_pilot_1_deferred": 0.0003472086973488331,
+      "fixed_pilot_2_completed": 0.00016258377581834793,
+      "fixed_pilot_2_deferred": 0.00017075007781386375,
+      "one_step_rollout": 0.0016543753445148468,
+      "two_step_rollout": 0.0023139170370996
+    },
+    "best_control": "one_step_rollout",
+    "relative_gap": {
+      "fraction": "2/179",
+      "value": 0.0111731843575419
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        1
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 671,
+    "elapsed_seconds": 0.01548416679725051
+  },
+  {
+    "sizes": [
+      2,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "threshold",
+    "costs": {
+      "optimal": {
+        "fraction": "685/12",
+        "value": 57.083333333333336
+      },
+      "posterior_index": {
+        "fraction": "62",
+        "value": 62.0
+      },
+      "finite_population_optimism": {
+        "fraction": "172/3",
+        "value": 57.333333333333336
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "121/2",
+        "value": 60.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "471/8",
+        "value": 58.875
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "181/3",
+        "value": 60.333333333333336
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "733/12",
+        "value": 61.083333333333336
+      },
+      "one_step_rollout": {
+        "fraction": "703/12",
+        "value": 58.583333333333336
+      },
+      "two_step_rollout": {
+        "fraction": "685/12",
+        "value": 57.083333333333336
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.011205499991774559,
+      "posterior_index": 5.7416968047618866e-05,
+      "finite_population_optimism": 0.0003577917814254761,
+      "fixed_pilot_1_completed": 0.0002843327820301056,
+      "fixed_pilot_1_deferred": 0.00030229100957512856,
+      "fixed_pilot_2_completed": 0.00027799978852272034,
+      "fixed_pilot_2_deferred": 0.00030904170125722885,
+      "one_step_rollout": 0.002826083917170763,
+      "two_step_rollout": 0.0019471668638288975
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 793,
+    "elapsed_seconds": 0.01760412473231554
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      4,
+      4
+    ],
+    "family": "pure",
+    "costs": {
+      "optimal": {
+        "fraction": "51",
+        "value": 51.0
+      },
+      "posterior_index": {
+        "fraction": "51",
+        "value": 51.0
+      },
+      "finite_population_optimism": {
+        "fraction": "51",
+        "value": 51.0
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "55",
+        "value": 55.0
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "103/2",
+        "value": 51.5
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "243/4",
+        "value": 60.75
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "227/4",
+        "value": 56.75
+      },
+      "one_step_rollout": {
+        "fraction": "51",
+        "value": 51.0
+      },
+      "two_step_rollout": {
+        "fraction": "51",
+        "value": 51.0
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.009470416698604822,
+      "posterior_index": 0.00020299991592764854,
+      "finite_population_optimism": 0.00022341683506965637,
+      "fixed_pilot_1_completed": 0.00018966710194945335,
+      "fixed_pilot_1_deferred": 0.0002004997804760933,
+      "fixed_pilot_2_completed": 0.00015912530943751335,
+      "fixed_pilot_2_deferred": 0.00019304221495985985,
+      "one_step_rollout": 0.001101790927350521,
+      "two_step_rollout": 0.002629833295941353
+    },
+    "best_control": "posterior_index",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "T",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 676,
+    "elapsed_seconds": 0.014402166940271854
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      4,
+      4
+    ],
+    "family": "uniform_count",
+    "costs": {
+      "optimal": {
+        "fraction": "1025/18",
+        "value": 56.94444444444444
+      },
+      "posterior_index": {
+        "fraction": "2051/36",
+        "value": 56.97222222222222
+      },
+      "finite_population_optimism": {
+        "fraction": "115/2",
+        "value": 57.5
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "1085/18",
+        "value": 60.27777777777778
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "514/9",
+        "value": 57.111111111111114
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "1123/18",
+        "value": 62.388888888888886
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "1033/18",
+        "value": 57.388888888888886
+      },
+      "one_step_rollout": {
+        "fraction": "1025/18",
+        "value": 56.94444444444444
+      },
+      "two_step_rollout": {
+        "fraction": "1025/18",
+        "value": 56.94444444444444
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.020425583235919476,
+      "posterior_index": 0.0009117089211940765,
+      "finite_population_optimism": 0.0007503749802708626,
+      "fixed_pilot_1_completed": 0.0010202499106526375,
+      "fixed_pilot_1_deferred": 0.0009081661701202393,
+      "fixed_pilot_2_completed": 0.0006292923353612423,
+      "fixed_pilot_2_deferred": 0.0007193330675363541,
+      "one_step_rollout": 0.004775625187903643,
+      "two_step_rollout": 0.008612458128482103
+    },
+    "best_control": "one_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "T",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        1
+      ],
+      "two_step_rollout": [
+        "T",
+        1
+      ]
+    },
+    "status": "complete",
+    "states": 1225,
+    "elapsed_seconds": 0.038804832845926285
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      4,
+      4
+    ],
+    "family": "interior",
+    "costs": {
+      "optimal": {
+        "fraction": "937/18",
+        "value": 52.05555555555556
+      },
+      "posterior_index": {
+        "fraction": "469/9",
+        "value": 52.111111111111114
+      },
+      "finite_population_optimism": {
+        "fraction": "469/9",
+        "value": 52.111111111111114
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "524/9",
+        "value": 58.22222222222222
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "470/9",
+        "value": 52.22222222222222
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "2227/36",
+        "value": 61.861111111111114
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "1891/36",
+        "value": 52.52777777777778
+      },
+      "one_step_rollout": {
+        "fraction": "937/18",
+        "value": 52.05555555555556
+      },
+      "two_step_rollout": {
+        "fraction": "937/18",
+        "value": 52.05555555555556
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.01483916724100709,
+      "posterior_index": 0.000508167315274477,
+      "finite_population_optimism": 0.0005927495658397675,
+      "fixed_pilot_1_completed": 0.0007127495482563972,
+      "fixed_pilot_1_deferred": 0.0005282498896121979,
+      "fixed_pilot_2_completed": 0.0004065409302711487,
+      "fixed_pilot_2_deferred": 0.0004092501476407051,
+      "one_step_rollout": 0.0028737080283463,
+      "two_step_rollout": 0.005660583730787039
+    },
+    "best_control": "one_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "T",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        1
+      ],
+      "two_step_rollout": [
+        "T",
+        1
+      ]
+    },
+    "status": "complete",
+    "states": 900,
+    "elapsed_seconds": 0.026582582853734493
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      4,
+      4
+    ],
+    "family": "threshold",
+    "costs": {
+      "optimal": {
+        "fraction": "1229/18",
+        "value": 68.27777777777777
+      },
+      "posterior_index": {
+        "fraction": "652/9",
+        "value": 72.44444444444444
+      },
+      "finite_population_optimism": {
+        "fraction": "1235/18",
+        "value": 68.61111111111111
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "1331/18",
+        "value": 73.94444444444444
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "1307/18",
+        "value": 72.61111111111111
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "223/3",
+        "value": 74.33333333333333
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "619/9",
+        "value": 68.77777777777777
+      },
+      "one_step_rollout": {
+        "fraction": "205/3",
+        "value": 68.33333333333333
+      },
+      "two_step_rollout": {
+        "fraction": "1235/18",
+        "value": 68.61111111111111
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.0151165840215981,
+      "posterior_index": 0.000477583147585392,
+      "finite_population_optimism": 0.0005583339370787144,
+      "fixed_pilot_1_completed": 0.00034849997609853745,
+      "fixed_pilot_1_deferred": 0.00039954064413905144,
+      "fixed_pilot_2_completed": 0.0002888329327106476,
+      "fixed_pilot_2_deferred": 0.0003655422478914261,
+      "one_step_rollout": 0.0028864163905382156,
+      "two_step_rollout": 0.005791791714727879
+    },
+    "best_control": "one_step_rollout",
+    "relative_gap": {
+      "fraction": "1/1230",
+      "value": 0.0008130081300813008
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "T",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 961,
+    "elapsed_seconds": 0.02629133313894272
+  },
+  {
+    "sizes": [
+      4,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "pure",
+    "costs": {
+      "optimal": {
+        "fraction": "67",
+        "value": 67.0
+      },
+      "posterior_index": {
+        "fraction": "79",
+        "value": 79.0
+      },
+      "finite_population_optimism": {
+        "fraction": "67",
+        "value": 67.0
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "289/4",
+        "value": 72.25
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "271/4",
+        "value": 67.75
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "80",
+        "value": 80.0
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "75",
+        "value": 75.0
+      },
+      "one_step_rollout": {
+        "fraction": "67",
+        "value": 67.0
+      },
+      "two_step_rollout": {
+        "fraction": "67",
+        "value": 67.0
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.03143662493675947,
+      "posterior_index": 0.00012116692960262299,
+      "finite_population_optimism": 0.0002969997003674507,
+      "fixed_pilot_1_completed": 0.0002650003880262375,
+      "fixed_pilot_1_deferred": 0.0002770829014480114,
+      "fixed_pilot_2_completed": 0.00023533403873443604,
+      "fixed_pilot_2_deferred": 0.00027083372697234154,
+      "one_step_rollout": 0.0019517499022185802,
+      "two_step_rollout": 0.0038981670513749123
+    },
+    "best_control": "finite_population_optimism",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 2025,
+    "elapsed_seconds": 0.03880145773291588
+  },
+  {
+    "sizes": [
+      4,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "uniform_count",
+    "costs": {
+      "optimal": {
+        "fraction": "137389/1800",
+        "value": 76.32722222222222
+      },
+      "posterior_index": {
+        "fraction": "1619/20",
+        "value": 80.95
+      },
+      "finite_population_optimism": {
+        "fraction": "82",
+        "value": 82.0
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "14551/180",
+        "value": 80.83888888888889
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "13831/180",
+        "value": 76.83888888888889
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "10091/120",
+        "value": 84.09166666666667
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "9451/120",
+        "value": 78.75833333333334
+      },
+      "one_step_rollout": {
+        "fraction": "275663/3600",
+        "value": 76.57305555555556
+      },
+      "two_step_rollout": {
+        "fraction": "137389/1800",
+        "value": 76.32722222222222
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.09806266706436872,
+      "posterior_index": 0.00027412502095103264,
+      "finite_population_optimism": 0.0015546251088380814,
+      "fixed_pilot_1_completed": 0.0019375411793589592,
+      "fixed_pilot_1_deferred": 0.0017464160919189453,
+      "fixed_pilot_2_completed": 0.0014542080461978912,
+      "fixed_pilot_2_deferred": 0.0016196249052882195,
+      "one_step_rollout": 0.013264667242765427,
+      "two_step_rollout": 0.02079695789143443
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 4900,
+    "elapsed_seconds": 0.14077250007539988
+  },
+  {
+    "sizes": [
+      4,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "interior",
+    "costs": {
+      "optimal": {
+        "fraction": "147/2",
+        "value": 73.5
+      },
+      "posterior_index": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "finite_population_optimism": {
+        "fraction": "1211/16",
+        "value": 75.6875
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "165/2",
+        "value": 82.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "339/4",
+        "value": 84.75
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "one_step_rollout": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "two_step_rollout": {
+        "fraction": "311/4",
+        "value": 77.75
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.06450712494552135,
+      "posterior_index": 0.00019520800560712814,
+      "finite_population_optimism": 0.0014046668075025082,
+      "fixed_pilot_1_completed": 0.00077037513256073,
+      "fixed_pilot_1_deferred": 0.00045354198664426804,
+      "fixed_pilot_2_completed": 0.0006489171646535397,
+      "fixed_pilot_2_deferred": 0.0007190410979092121,
+      "one_step_rollout": 0.001092833001166582,
+      "two_step_rollout": 0.0027147079817950726
+    },
+    "best_control": "finite_population_optimism",
+    "relative_gap": {
+      "fraction": "5/173",
+      "value": 0.028901734104046242
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "R",
+        0
+      ],
+      "two_step_rollout": [
+        "R",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 3721,
+    "elapsed_seconds": 0.07255874993279576
+  },
+  {
+    "sizes": [
+      4,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "threshold",
+    "costs": {
+      "optimal": {
+        "fraction": "259/3",
+        "value": 86.33333333333333
+      },
+      "posterior_index": {
+        "fraction": "92",
+        "value": 92.0
+      },
+      "finite_population_optimism": {
+        "fraction": "265/3",
+        "value": 88.33333333333333
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "193/2",
+        "value": 96.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "369/4",
+        "value": 92.25
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "295/3",
+        "value": 98.33333333333333
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "1111/12",
+        "value": 92.58333333333333
+      },
+      "one_step_rollout": {
+        "fraction": "365/4",
+        "value": 91.25
+      },
+      "two_step_rollout": {
+        "fraction": "1075/12",
+        "value": 89.58333333333333
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.061913750134408474,
+      "posterior_index": 8.504185825586319e-05,
+      "finite_population_optimism": 0.0008151251822710037,
+      "fixed_pilot_1_completed": 0.00038891611620783806,
+      "fixed_pilot_1_deferred": 0.0007085837423801422,
+      "fixed_pilot_2_completed": 0.0005268747918307781,
+      "fixed_pilot_2_deferred": 0.000669542234390974,
+      "one_step_rollout": 0.0021038749255239964,
+      "two_step_rollout": 0.0018403748981654644
+    },
+    "best_control": "finite_population_optimism",
+    "relative_gap": {
+      "fraction": "6/265",
+      "value": 0.022641509433962263
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "R",
+        0
+      ],
+      "two_step_rollout": [
+        "R",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 3721,
+    "elapsed_seconds": 0.06910612480714917
+  },
+  {
+    "sizes": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      4,
+      8
+    ],
+    "family": "pure",
+    "costs": {
+      "optimal": {
+        "fraction": "201/2",
+        "value": 100.5
+      },
+      "posterior_index": {
+        "fraction": "111",
+        "value": 111.0
+      },
+      "finite_population_optimism": {
+        "fraction": "201/2",
+        "value": 100.5
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "239/2",
+        "value": 119.5
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "102",
+        "value": 102.0
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "523/4",
+        "value": 130.75
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "453/4",
+        "value": 113.25
+      },
+      "one_step_rollout": {
+        "fraction": "403/4",
+        "value": 100.75
+      },
+      "two_step_rollout": {
+        "fraction": "201/2",
+        "value": 100.5
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.3525986671447754,
+      "posterior_index": 0.00027520908042788506,
+      "finite_population_optimism": 0.0007378747686743736,
+      "fixed_pilot_1_completed": 0.0006298748776316643,
+      "fixed_pilot_1_deferred": 0.0007010418921709061,
+      "fixed_pilot_2_completed": 0.0004933751188218594,
+      "fixed_pilot_2_deferred": 0.0006844582967460155,
+      "one_step_rollout": 0.007454250007867813,
+      "two_step_rollout": 0.01838991604745388
+    },
+    "best_control": "finite_population_optimism",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 17576,
+    "elapsed_seconds": 0.38202779134735465
+  },
+  {
+    "sizes": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      4,
+      8
+    ],
+    "family": "uniform_count",
+    "costs": {
+      "optimal": {
+        "fraction": "667/6",
+        "value": 111.16666666666667
+      },
+      "posterior_index": {
+        "fraction": "4139/36",
+        "value": 114.97222222222223
+      },
+      "finite_population_optimism": {
+        "fraction": "116",
+        "value": 116.0
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "773/6",
+        "value": 128.83333333333334
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "335/3",
+        "value": 111.66666666666667
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "4811/36",
+        "value": 133.63888888888889
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "4109/36",
+        "value": 114.13888888888889
+      },
+      "one_step_rollout": {
+        "fraction": "2671/24",
+        "value": 111.29166666666667
+      },
+      "two_step_rollout": {
+        "fraction": "667/6",
+        "value": 111.16666666666667
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.982794875279069,
+      "posterior_index": 0.0010086670517921448,
+      "finite_population_optimism": 0.004228875041007996,
+      "fixed_pilot_1_completed": 0.0114271673373878,
+      "fixed_pilot_1_deferred": 0.005321667063981295,
+      "fixed_pilot_2_completed": 0.0035535418428480625,
+      "fixed_pilot_2_deferred": 0.005022875033318996,
+      "one_step_rollout": 0.04922987474128604,
+      "two_step_rollout": 0.09921608259901404
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 42875,
+    "elapsed_seconds": 1.1618890827521682
+  },
+  {
+    "sizes": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      4,
+      8
+    ],
+    "family": "interior",
+    "costs": {
+      "optimal": {
+        "fraction": "1867/18",
+        "value": 103.72222222222223
+      },
+      "posterior_index": {
+        "fraction": "973/9",
+        "value": 108.11111111111111
+      },
+      "finite_population_optimism": {
+        "fraction": "935/9",
+        "value": 103.88888888888889
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "1133/9",
+        "value": 125.88888888888889
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "938/9",
+        "value": 104.22222222222223
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "1597/12",
+        "value": 133.08333333333334
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "1279/12",
+        "value": 106.58333333333333
+      },
+      "one_step_rollout": {
+        "fraction": "3749/36",
+        "value": 104.13888888888889
+      },
+      "two_step_rollout": {
+        "fraction": "1867/18",
+        "value": 103.72222222222223
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.6342507917433977,
+      "posterior_index": 0.0006081252358853817,
+      "finite_population_optimism": 0.00260945875197649,
+      "fixed_pilot_1_completed": 0.0031066667288541794,
+      "fixed_pilot_1_deferred": 0.0028065419755876064,
+      "fixed_pilot_2_completed": 0.0018428750336170197,
+      "fixed_pilot_2_deferred": 0.0020950003527104855,
+      "one_step_rollout": 0.02827824978157878,
+      "two_step_rollout": 0.05182804120704532
+    },
+    "best_control": "two_step_rollout",
+    "relative_gap": {
+      "fraction": "0",
+      "value": 0.0
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "R",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 27000,
+    "elapsed_seconds": 0.7274951674044132
+  },
+  {
+    "sizes": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      4,
+      8
+    ],
+    "family": "threshold",
+    "costs": {
+      "optimal": {
+        "fraction": "2153/18",
+        "value": 119.61111111111111
+      },
+      "posterior_index": {
+        "fraction": "2237/18",
+        "value": 124.27777777777777
+      },
+      "finite_population_optimism": {
+        "fraction": "1105/9",
+        "value": 122.77777777777777
+      },
+      "fixed_pilot_1_completed": {
+        "fraction": "2639/18",
+        "value": 146.61111111111111
+      },
+      "fixed_pilot_1_deferred": {
+        "fraction": "1139/9",
+        "value": 126.55555555555556
+      },
+      "fixed_pilot_2_completed": {
+        "fraction": "1330/9",
+        "value": 147.77777777777777
+      },
+      "fixed_pilot_2_deferred": {
+        "fraction": "1103/9",
+        "value": 122.55555555555556
+      },
+      "one_step_rollout": {
+        "fraction": "359/3",
+        "value": 119.66666666666667
+      },
+      "two_step_rollout": {
+        "fraction": "1447/12",
+        "value": 120.58333333333333
+      }
+    },
+    "timing_seconds": {
+      "optimal": 0.5977619998157024,
+      "posterior_index": 0.0016527920961380005,
+      "finite_population_optimism": 0.002604125067591667,
+      "fixed_pilot_1_completed": 0.0018340842798352242,
+      "fixed_pilot_1_deferred": 0.0018950002267956734,
+      "fixed_pilot_2_completed": 0.0014047077856957912,
+      "fixed_pilot_2_deferred": 0.0019435002468526363,
+      "one_step_rollout": 0.012645625043660402,
+      "two_step_rollout": 0.040172708220779896
+    },
+    "best_control": "one_step_rollout",
+    "relative_gap": {
+      "fraction": "1/2154",
+      "value": 0.00046425255338904364
+    },
+    "initial_actions": {
+      "optimal": [
+        "T",
+        0
+      ],
+      "posterior_index": [
+        "T",
+        0
+      ],
+      "finite_population_optimism": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_1_deferred": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_completed": [
+        "T",
+        0
+      ],
+      "fixed_pilot_2_deferred": [
+        "T",
+        0
+      ],
+      "one_step_rollout": [
+        "T",
+        0
+      ],
+      "two_step_rollout": [
+        "T",
+        0
+      ]
+    },
+    "status": "complete",
+    "states": 27869,
+    "elapsed_seconds": 0.6619833749718964
+  }
+]

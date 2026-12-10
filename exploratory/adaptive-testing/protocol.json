@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "status": "frozen before numerical results",
+  "question": "Does exact Bayesian adaptive testing materially improve over matched adaptive controls?",
+  "model": "Independent priors over fixed zero counts per class, uniformly permuted binary durations {0,cap}. Unit tests, raw cap execution reveals nothing, total completion cost.",
+  "configurations": [
+    {
+      "sizes": [
+        3,
+        3
+      ],
+      "caps": [
+        2,
+        2
+      ]
+    },
+    {
+      "sizes": [
+        2,
+        4
+      ],
+      "caps": [
+        2,
+        4
+      ]
+    },
+    {
+      "sizes": [
+        3,
+        3
+      ],
+      "caps": [
+        4,
+        4
+      ]
+    },
+    {
+      "sizes": [
+        4,
+        4
+      ],
+      "caps": [
+        2,
+        4
+      ]
+    },
+    {
+      "sizes": [
+        3,
+        3,
+        3
+      ],
+      "caps": [
+        2,
+        4,
+        8
+      ]
+    }
+  ],
+  "prior_families": [
+    "pure",
+    "uniform_count",
+    "interior",
+    "threshold"
+  ],
+  "prior_definitions": {
+    "pure": "Equal weights on zero counts 0 and m",
+    "uniform_count": "Uniform on 0,...,m",
+    "interior": "Equal weights on counts 1 and m-1, duplicates merged",
+    "threshold": "Equal weights on max(0,ceil(m/cap)-1) and min(m,ceil(m/cap)+1), duplicates merged"
+  },
+  "controls": [
+    "posterior_index",
+    "finite_population_optimism",
+    "fixed_pilot_1_completed",
+    "fixed_pilot_1_deferred",
+    "fixed_pilot_2_completed",
+    "fixed_pilot_2_deferred",
+    "one_step_rollout",
+    "two_step_rollout"
+  ],
+  "rollout_definition": "Exact expectation of 1 or 2 legal operations followed by posterior-index continuation, replan after every actual observation or operation. This gives controls exact evaluation of their own scores.",
+  "confidence_delta": 0.05,
+  "confidence_rule": "For t tests, Hoeffding radius sqrt(log(2*K*n/delta)/(2*t)) for original zero fraction, intersect prior support and feasible observed counts. Union bound over all class/test prefixes. Convert upper count to predictive remaining fraction (Z-s)/(m-t).",
+  "primary_metric": "(best control expected cost - optimal expected cost)/best control expected cost",
+  "practical_screen": {
+    "minimum_gap": 0.02,
+    "required": "At least two nondegenerate prior families and at least one three-class case exceed 2 percent beyond best of all controls. Also identify decision mechanism and evidence that exact optimization is not already inexpensive at intended deployment scale. Passing numerical screen alone is not novelty or authorization to scale."
+  },
+  "bounds": {
+    "cases": 20,
+    "maximum_jobs": 9,
+    "maximum_unique_states_per_case": 250000,
+    "seconds_per_case": 90,
+    "seconds_total": 600
+  },
+  "analysis": "All declared cases retained. Exact Fraction arithmetic for value calculations. No stochastic significance test for exhaustive prior expectations. Timing descriptive. No training data or RL training in this stage.",
+  "stop": "No RL pilot if strong controls close gap, exact computation is already cheap at target scale, information leaks, or incomplete cases prevent the declared screen."
+}

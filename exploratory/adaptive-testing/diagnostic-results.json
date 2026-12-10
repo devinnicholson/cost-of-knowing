@@ -1,0 +1,350 @@
+[
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      2
+    ],
+    "family": "threshold",
+    "policies": {
+      "posterior_index_raw_ties": {
+        "fraction": "587/18",
+        "value": 32.611111111111114
+      },
+      "one_step_rollout_raw_ties": {
+        "fraction": "94/3",
+        "value": 31.333333333333332
+      },
+      "two_step_rollout_raw_ties": {
+        "fraction": "569/18",
+        "value": 31.61111111111111
+      },
+      "depth_3_raw_ties": {
+        "fraction": "281/9",
+        "value": 31.22222222222222
+      },
+      "depth_4_raw_ties": {
+        "fraction": "281/9",
+        "value": 31.22222222222222
+      },
+      "posterior_index_test_ties": {
+        "fraction": "127/4",
+        "value": 31.75
+      },
+      "one_step_rollout_test_ties": {
+        "fraction": "94/3",
+        "value": 31.333333333333332
+      },
+      "two_step_rollout_test_ties": {
+        "fraction": "94/3",
+        "value": 31.333333333333332
+      },
+      "depth_3_test_ties": {
+        "fraction": "281/9",
+        "value": 31.22222222222222
+      },
+      "depth_4_test_ties": {
+        "fraction": "281/9",
+        "value": 31.22222222222222
+      }
+    },
+    "cold_seconds": {}
+  },
+  {
+    "sizes": [
+      2,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "interior",
+    "policies": {
+      "posterior_index_raw_ties": {
+        "fraction": "191/4",
+        "value": 47.75
+      },
+      "one_step_rollout_raw_ties": {
+        "fraction": "179/4",
+        "value": 44.75
+      },
+      "two_step_rollout_raw_ties": {
+        "fraction": "179/4",
+        "value": 44.75
+      },
+      "depth_3_raw_ties": {
+        "fraction": "177/4",
+        "value": 44.25
+      },
+      "depth_4_raw_ties": {
+        "fraction": "177/4",
+        "value": 44.25
+      },
+      "posterior_index_test_ties": {
+        "fraction": "89/2",
+        "value": 44.5
+      },
+      "one_step_rollout_test_ties": {
+        "fraction": "89/2",
+        "value": 44.5
+      },
+      "two_step_rollout_test_ties": {
+        "fraction": "89/2",
+        "value": 44.5
+      },
+      "depth_3_test_ties": {
+        "fraction": "177/4",
+        "value": 44.25
+      },
+      "depth_4_test_ties": {
+        "fraction": "177/4",
+        "value": 44.25
+      }
+    },
+    "cold_seconds": {}
+  },
+  {
+    "sizes": [
+      3,
+      3
+    ],
+    "caps": [
+      4,
+      4
+    ],
+    "family": "threshold",
+    "policies": {
+      "posterior_index_raw_ties": {
+        "fraction": "652/9",
+        "value": 72.44444444444444
+      },
+      "one_step_rollout_raw_ties": {
+        "fraction": "205/3",
+        "value": 68.33333333333333
+      },
+      "two_step_rollout_raw_ties": {
+        "fraction": "1235/18",
+        "value": 68.61111111111111
+      },
+      "depth_3_raw_ties": {
+        "fraction": "1229/18",
+        "value": 68.27777777777777
+      },
+      "depth_4_raw_ties": {
+        "fraction": "1229/18",
+        "value": 68.27777777777777
+      },
+      "posterior_index_test_ties": {
+        "fraction": "2533/36",
+        "value": 70.36111111111111
+      },
+      "one_step_rollout_test_ties": {
+        "fraction": "205/3",
+        "value": 68.33333333333333
+      },
+      "two_step_rollout_test_ties": {
+        "fraction": "205/3",
+        "value": 68.33333333333333
+      },
+      "depth_3_test_ties": {
+        "fraction": "1229/18",
+        "value": 68.27777777777777
+      },
+      "depth_4_test_ties": {
+        "fraction": "1229/18",
+        "value": 68.27777777777777
+      }
+    },
+    "cold_seconds": {}
+  },
+  {
+    "sizes": [
+      4,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "interior",
+    "policies": {
+      "posterior_index_raw_ties": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "one_step_rollout_raw_ties": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "two_step_rollout_raw_ties": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "depth_3_raw_ties": {
+        "fraction": "147/2",
+        "value": 73.5
+      },
+      "depth_4_raw_ties": {
+        "fraction": "147/2",
+        "value": 73.5
+      },
+      "posterior_index_test_ties": {
+        "fraction": "299/4",
+        "value": 74.75
+      },
+      "one_step_rollout_test_ties": {
+        "fraction": "149/2",
+        "value": 74.5
+      },
+      "two_step_rollout_test_ties": {
+        "fraction": "297/4",
+        "value": 74.25
+      },
+      "depth_3_test_ties": {
+        "fraction": "147/2",
+        "value": 73.5
+      },
+      "depth_4_test_ties": {
+        "fraction": "147/2",
+        "value": 73.5
+      }
+    },
+    "labelled_optimum": {
+      "fraction": "147/2",
+      "value": 73.5
+    },
+    "labelled_check_seconds": 10.318925166968256,
+    "cold_seconds": {
+      "optimal": 0.06530870916321874,
+      "posterior_index": 0.00024958280846476555,
+      "two_step_rollout": 0.0036901249550282955,
+      "depth_3": 0.031327042263001204,
+      "depth_4": 0.05204691691324115
+    }
+  },
+  {
+    "sizes": [
+      4,
+      4
+    ],
+    "caps": [
+      2,
+      4
+    ],
+    "family": "threshold",
+    "policies": {
+      "posterior_index_raw_ties": {
+        "fraction": "92",
+        "value": 92.0
+      },
+      "one_step_rollout_raw_ties": {
+        "fraction": "365/4",
+        "value": 91.25
+      },
+      "two_step_rollout_raw_ties": {
+        "fraction": "1075/12",
+        "value": 89.58333333333333
+      },
+      "depth_3_raw_ties": {
+        "fraction": "259/3",
+        "value": 86.33333333333333
+      },
+      "depth_4_raw_ties": {
+        "fraction": "259/3",
+        "value": 86.33333333333333
+      },
+      "posterior_index_test_ties": {
+        "fraction": "351/4",
+        "value": 87.75
+      },
+      "one_step_rollout_test_ties": {
+        "fraction": "1039/12",
+        "value": 86.58333333333333
+      },
+      "two_step_rollout_test_ties": {
+        "fraction": "1039/12",
+        "value": 86.58333333333333
+      },
+      "depth_3_test_ties": {
+        "fraction": "259/3",
+        "value": 86.33333333333333
+      },
+      "depth_4_test_ties": {
+        "fraction": "259/3",
+        "value": 86.33333333333333
+      }
+    },
+    "labelled_optimum": {
+      "fraction": "259/3",
+      "value": 86.33333333333333
+    },
+    "labelled_check_seconds": 9.129774833098054,
+    "cold_seconds": {
+      "optimal": 0.0643779169768095,
+      "posterior_index": 0.00010712491348385811,
+      "two_step_rollout": 0.0030337083153426647,
+      "depth_3": 0.023755582980811596,
+      "depth_4": 0.04302608361467719
+    }
+  },
+  {
+    "sizes": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      2,
+      4,
+      8
+    ],
+    "family": "threshold",
+    "policies": {
+      "posterior_index_raw_ties": {
+        "fraction": "2237/18",
+        "value": 124.27777777777777
+      },
+      "one_step_rollout_raw_ties": {
+        "fraction": "359/3",
+        "value": 119.66666666666667
+      },
+      "two_step_rollout_raw_ties": {
+        "fraction": "1447/12",
+        "value": 120.58333333333333
+      },
+      "depth_3_raw_ties": {
+        "fraction": "359/3",
+        "value": 119.66666666666667
+      },
+      "depth_4_raw_ties": {
+        "fraction": "4309/36",
+        "value": 119.69444444444444
+      },
+      "posterior_index_test_ties": {
+        "fraction": "2177/18",
+        "value": 120.94444444444444
+      },
+      "one_step_rollout_test_ties": {
+        "fraction": "359/3",
+        "value": 119.66666666666667
+      },
+      "two_step_rollout_test_ties": {
+        "fraction": "1078/9",
+        "value": 119.77777777777777
+      },
+      "depth_3_test_ties": {
+        "fraction": "359/3",
+        "value": 119.66666666666667
+      },
+      "depth_4_test_ties": {
+        "fraction": "2153/18",
+        "value": 119.61111111111111
+      }
+    },
+    "cold_seconds": {}
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "family": "interior",
+  "sizes": [
+    4,
+    4
+  ],
+  "caps": [
+    2,
+    4
+  ],
+  "root_action_values": [
+    {
+      "action": [
+        "R",
+        0
+      ],
+      "optimal_continuation": {
+        "fraction": "305/4",
+        "value": 76.25
+      },
+      "lookahead_1": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "lookahead_2": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "lookahead_3": {
+        "fraction": "311/4",
+        "value": 77.75
+      }
+    },
+    {
+      "action": [
+        "R",
+        1
+      ],
+      "optimal_continuation": {
+        "fraction": "359/4",
+        "value": 89.75
+      },
+      "lookahead_1": {
+        "fraction": "185/2",
+        "value": 92.5
+      },
+      "lookahead_2": {
+        "fraction": "185/2",
+        "value": 92.5
+      },
+      "lookahead_3": {
+        "fraction": "185/2",
+        "value": 92.5
+      }
+    },
+    {
+      "action": [
+        "T",
+        0
+      ],
+      "optimal_continuation": {
+        "fraction": "147/2",
+        "value": 73.5
+      },
+      "lookahead_1": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "lookahead_2": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "lookahead_3": {
+        "fraction": "149/2",
+        "value": 74.5
+      }
+    },
+    {
+      "action": [
+        "T",
+        1
+      ],
+      "optimal_continuation": {
+        "fraction": "147/2",
+        "value": 73.5
+      },
+      "lookahead_1": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "lookahead_2": {
+        "fraction": "311/4",
+        "value": 77.75
+      },
+      "lookahead_3": {
+        "fraction": "303/4",
+        "value": 75.75
+      }
+    }
+  ],
+  "class_zero_probability_after_successive_zeros": [
+    {
+      "fraction": "1/2",
+      "value": 0.5
+    },
+    {
+      "fraction": "1/2",
+      "value": 0.5
+    },
+    {
+      "fraction": "1/2",
+      "value": 0.5
+    },
+    {
+      "fraction": "0",
+      "value": 0.0
+    }
+  ],
+  "parity_world_count": 8,
+  "parity_world_weight": "1/8"
+}

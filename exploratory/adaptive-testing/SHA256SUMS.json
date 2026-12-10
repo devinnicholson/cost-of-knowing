@@ -1,0 +1,17 @@
+{
+  "README.md": "bb989d284ed84d92c3565c500f3b4308485fb22175848a169415578c0afdc50f",
+  "FINDINGS.md": "59a912dfe72ab4c42aa2554e42e645721d22b5e9d54c8feede6271c920b0a6de",
+  "MODEL.md": "ee3d3e8bdcde2f68e4a8f1c7cbc3dfca074f080bb84d88c280ce5a27760d74db",
+  "protocol.json": "d76032a2847dc0374908d45099d1e4520fa548748a2af29bfc9fdef437650555",
+  "DIAGNOSTIC_PROTOCOL.md": "618ff37d7816b15035d90a9b2705006bd17fe8e98ec1335d85e090a0b9bd782f",
+  "study.py": "5311e09d4bac820ce8a264882458592986a9071aee7ae27f997dd5a0954b14f3",
+  "diagnostic.py": "759a9a2a3a9d4f4c96df5f01fe832f87cea9dbff7cfd0e93ddc836804ad85940",
+  "explain.py": "cbc55a60968d4477f10ebfa76948f14d3079cba5025ef8cb4920a370f0e2e7a1",
+  "verify.py": "a5b8f3811ea1d15b45c8a0f0d7f2a9b282e48b473cf2ee2473a0b40af53db203",
+  "results.json": "699b1f9cc87af4b6072d36a22e02cb2875893fdf481f01f974c58238375d069b",
+  "checks.json": "3aee05193eecc51bf01d2e8064007d88570dc77dcaf6b991f2bd470d3205bed7",
+  "diagnostic-results.json": "d2baaeee62f372a7949832fa4071d98ef6d32f51dc2b63db169ab1908dc3c31d",
+  "worked-decision.json": "3cf1ff97c075871186e831710554ec8ca9332410b7a8006e1928c598b65fa47f",
+  "manifest.json": "61ce2579715100e92eaad713b84c2e82428500eeb5b310cdaf4dfb1a0a31a5ea",
+  "environment.json": "74e5163fe21fab2ec1ce7588f847ab1b5b1bebf744ab9057a44d0aa9a56d2338"
+}

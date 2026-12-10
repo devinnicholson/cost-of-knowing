@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 3.619920500088483,
+  "cases": 20,
+  "sha256": {
+    "protocol.json": "d76032a2847dc0374908d45099d1e4520fa548748a2af29bfc9fdef437650555",
+    "study.py": "5311e09d4bac820ce8a264882458592986a9071aee7ae27f997dd5a0954b14f3",
+    "checks.json": "3aee05193eecc51bf01d2e8064007d88570dc77dcaf6b991f2bd470d3205bed7",
+    "results.json": "699b1f9cc87af4b6072d36a22e02cb2875893fdf481f01f974c58238375d069b"
+  }
+}

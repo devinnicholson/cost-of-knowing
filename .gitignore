@@ -9,6 +9,9 @@
 !/artifact-manifest.json
 !/.github/
 !/docs/
+!/exploratory/
+/exploratory/*
+!/exploratory/adaptive-testing/
 /docs/*
 !/docs/contribution.md
 !/docs/reproduction.md
