@@ -12,6 +12,7 @@
 /docs/*
 !/docs/contribution.md
 !/docs/reproduction.md
+!/docs/future-work.md
 !/scripts/
 !/tests/
 !/project/

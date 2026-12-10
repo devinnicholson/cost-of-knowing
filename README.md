@@ -49,6 +49,10 @@ Mean total completion cost divided by the realized clairvoyant lower bound, with
 
 The [saved summary](project/cost-of-knowing-research-paper/experiments/summary.json) includes all controls, pilot sizes and paired uncertainty estimates. Deferring samples reduces cost on some workloads and increases it on others.
 
+## Further questions
+
+A possible follow-up is to learn when another test is worth its delay to the remaining workload. The [adaptive-testing research note](docs/future-work.md) compares this idea with existing methods and describes the evidence needed before a training experiment. It is an open direction, with no demonstrated improvement over strong adaptive controls yet.
+
 ## Repository contents
 
 | Path | Contents |
