@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-08",
+  "purpose": "Bounded synthetic implementation study for the class report, not a publication or real-system evaluation",
+  "seed_base": 2242000,
+  "replicates": 100,
+  "families": ["homogeneous", "mixed", "near_threshold", "balanced", "all_long", "all_short"],
+  "sweep_classes": 16,
+  "sweep_class_size": 32,
+  "pilot_sizes": [1, 2, 4, 8, 11, 16, 32],
+  "scaling_class_sizes": [16, 64, 256],
+  "scaling_families": ["homogeneous", "mixed", "near_threshold"],
+  "cap": 2,
+  "controls": ["raw", "test_defer", "known_proportions", "pooled_deferred_4"],
+  "primary_comparison": "Within each family and pilot size, deferred versus completed pilots on the same labeled workload",
+  "metrics": ["sum_completion_times", "test_count", "realized_clairvoyant_lower_bound"],
+  "uncertainty": "Mean paired differences and Monte Carlo standard errors over 100 independent seeded permutations; descriptive intervals use mean plus or minus 1.96 MCSE, not simultaneous confidence guarantees",
+  "inference": "Conditional on these finite synthetic multisets and randomized label/class orders, not representative of a production workload",
+  "selection": "All declared pilot sizes and families retained. No choice of a winning pilot budget presented as held-out tuning. Scaling methods fixed before running.",
+  "scaling_methods": ["raw", "known_proportions", "pooled_deferred_4", "completed_4", "deferred_4", "completed_theory", "deferred_theory"]
+}

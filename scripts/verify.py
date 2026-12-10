@@ -7,7 +7,7 @@ import json
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-SCHEDULING = ROOT / 'project/cost-of-knowing-research-paper/experiments'
+SCHEDULING = ROOT / 'experiments'
 
 
 def digest(path):

@@ -7,12 +7,13 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-SCHEDULING = ROOT / 'project/cost-of-knowing-research-paper/experiments'
+SCHEDULING = ROOT / 'experiments'
 
 
 def fresh_output(value):
     path = Path(value).resolve()
-    if path == ROOT or ROOT / 'project' in path.parents or ROOT / 'research' in path.parents:
+    protected = [ROOT / name for name in ('experiments', 'figures', 'exploratory', 'project', 'research')]
+    if path == ROOT or any(path == base or base in path.parents for base in protected):
         raise ValueError('Choose an output outside the original artifact directories')
     path.mkdir(parents=True, exist_ok=False)
     return path

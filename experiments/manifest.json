@@ -1,0 +1,12 @@
+{
+  "episodes": 17100,
+  "elapsed_seconds": 13.76416274998337,
+  "python": "3.14.6",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "hashes": {
+    "study.py": "21320c3374ccd194ff8d6757dfcc432b53616c839836d4b423885150159ade4d",
+    "protocol.json": "bb17e1a9ac58b1c6ac60320a9173d6840d76d6443f6f50390b7421b295512556",
+    "rows.csv": "757b512b38b816407f894c14d43a22f98c3bd875a2caac2fe8d09a6a1cd51777"
+  },
+  "scope": "Conditional on these finite synthetic multisets and randomized label/class orders, not representative of a production workload"
+}

@@ -1,18 +1,16 @@
 {
-  "description": "Scheduling manuscript, implementation and archived experiment outputs.",
+  "description": "Frozen scheduling implementation and archived experiment outputs.",
   "sha256": {
-    "project/cost-of-knowing-research-paper/main.tex": "ed40420d74026c930aa3c85646def4a613fda8651fa1a62469f86b3b0aad947a",
-    "project/cost-of-knowing-research-paper/main.pdf": "ecfaafd12669eb54c20a6b07babe2ca7d5d661eb2604b928a65b9ffa5397d7c4",
-    "project/cost-of-knowing-research-paper/figures/paired-table.tex": "29d6f34bfa36e487b5e8d5a866a4eb5e000cca82104e423b9683e4a817a795a6",
-    "project/cost-of-knowing-research-paper/figures/pilot-cost.pdf": "38c65bb5f89ba90faf49d0dbc3143468fa7b12ea4d5668f1278242307400c65d",
-    "project/cost-of-knowing-research-paper/figures/results-table.tex": "1cc6765060d49e2c6fbd923666c633e34014271b5f539cd266bdb6f554c92566",
-    "project/cost-of-knowing-research-paper/figures/scaling.pdf": "8724ad639dcd7b52dfae85b47ea933f9b3df2faab3bd771c8da572a7d36cdee9",
-    "project/cost-of-knowing-research-paper/experiments/checks.json": "368b22a5c9e2938e649016e00e29ffd0bf18fd9039691e7fd0b380ac98b62ce2",
-    "project/cost-of-knowing-research-paper/experiments/figures.py": "e21698e21673937cc94e0ad1b2e7980f2efbebccd4c9976c39331e3f25795619",
-    "project/cost-of-knowing-research-paper/experiments/manifest.json": "c56b1b40180bf385e30e1f8a76bce9a8b646376eaf76247e20cde35ebfa8006d",
-    "project/cost-of-knowing-research-paper/experiments/protocol.json": "bb17e1a9ac58b1c6ac60320a9173d6840d76d6443f6f50390b7421b295512556",
-    "project/cost-of-knowing-research-paper/experiments/rows.csv": "757b512b38b816407f894c14d43a22f98c3bd875a2caac2fe8d09a6a1cd51777",
-    "project/cost-of-knowing-research-paper/experiments/study.py": "21320c3374ccd194ff8d6757dfcc432b53616c839836d4b423885150159ade4d",
-    "project/cost-of-knowing-research-paper/experiments/summary.json": "cdcb1881bebac47a01323fc639d1554b108ba92576813b7fe04e347a8a039787"
+    "figures/paired-table.tex": "29d6f34bfa36e487b5e8d5a866a4eb5e000cca82104e423b9683e4a817a795a6",
+    "figures/pilot-cost.pdf": "38c65bb5f89ba90faf49d0dbc3143468fa7b12ea4d5668f1278242307400c65d",
+    "figures/results-table.tex": "1cc6765060d49e2c6fbd923666c633e34014271b5f539cd266bdb6f554c92566",
+    "figures/scaling.pdf": "8724ad639dcd7b52dfae85b47ea933f9b3df2faab3bd771c8da572a7d36cdee9",
+    "experiments/checks.json": "368b22a5c9e2938e649016e00e29ffd0bf18fd9039691e7fd0b380ac98b62ce2",
+    "experiments/figures.py": "e21698e21673937cc94e0ad1b2e7980f2efbebccd4c9976c39331e3f25795619",
+    "experiments/manifest.json": "c56b1b40180bf385e30e1f8a76bce9a8b646376eaf76247e20cde35ebfa8006d",
+    "experiments/protocol.json": "bb17e1a9ac58b1c6ac60320a9173d6840d76d6443f6f50390b7421b295512556",
+    "experiments/rows.csv": "757b512b38b816407f894c14d43a22f98c3bd875a2caac2fe8d09a6a1cd51777",
+    "experiments/study.py": "21320c3374ccd194ff8d6757dfcc432b53616c839836d4b423885150159ade4d",
+    "experiments/summary.json": "cdcb1881bebac47a01323fc639d1554b108ba92576813b7fe04e347a8a039787"
   }
 }

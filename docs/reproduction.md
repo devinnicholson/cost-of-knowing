@@ -24,6 +24,4 @@ python3 -m venv .venv
 .venv/bin/python scripts/reproduce.py --output runs/scheduling-figures --figures
 ```
 
-Generated plots and table fragments appear in `runs/scheduling-figures/figures`. The wrapper checks the table fragments against their archived versions. PDF metadata and font rendering can vary with the ReportLab version, so PDF byte equality is not required. The checked-in manuscript and its figures remain unchanged.
-
-The paper source is self-contained apart from its adjacent `figures` directory. The repository includes the PDF.
+Generated plots and table fragments appear in `runs/scheduling-figures/figures`. The wrapper checks the table fragments against their archived versions. PDF metadata and font rendering can vary with the ReportLab version, so PDF byte equality is not required. The archived figures remain unchanged.

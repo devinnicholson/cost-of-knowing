@@ -1,0 +1,5976 @@
+{
+  "summary": [
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_1",
+      "cost": {
+        "mean": 270728.0,
+        "mcse": 0.0,
+        "interval": [
+          270728.0,
+          270728.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0307322124756335,
+        "mcse": 0.0,
+        "interval": [
+          1.0307322124756335,
+          1.0307322124756335
+        ]
+      },
+      "tests": {
+        "mean": 16,
+        "mcse": 0.0,
+        "interval": [
+          16.0,
+          16.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_11",
+      "cost": {
+        "mean": 337368.0,
+        "mcse": 0.0,
+        "interval": [
+          337368.0,
+          337368.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.2844480994152048,
+        "mcse": 0.0,
+        "interval": [
+          1.2844480994152048,
+          1.2844480994152048
+        ]
+      },
+      "tests": {
+        "mean": 176,
+        "mcse": 0.0,
+        "interval": [
+          176.0,
+          176.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_16",
+      "cost": {
+        "mean": 361088.0,
+        "mcse": 0.0,
+        "interval": [
+          361088.0,
+          361088.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.374756335282651,
+        "mcse": 0.0,
+        "interval": [
+          1.374756335282651,
+          1.374756335282651
+        ]
+      },
+      "tests": {
+        "mean": 256,
+        "mcse": 0.0,
+        "interval": [
+          256.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_2",
+      "cost": {
+        "mean": 278544.0,
+        "mcse": 0.0,
+        "interval": [
+          278544.0,
+          278544.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0604897660818713,
+        "mcse": 0.0,
+        "interval": [
+          1.0604897660818713,
+          1.0604897660818713
+        ]
+      },
+      "tests": {
+        "mean": 32,
+        "mcse": 0.0,
+        "interval": [
+          32.0,
+          32.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_32",
+      "cost": {
+        "mean": 393984.0,
+        "mcse": 0.0,
+        "interval": [
+          393984.0,
+          393984.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5,
+        "mcse": 0.0,
+        "interval": [
+          1.5,
+          1.5
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_4",
+      "cost": {
+        "mean": 293408.0,
+        "mcse": 0.0,
+        "interval": [
+          293408.0,
+          293408.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.1170808966861598,
+        "mcse": 0.0,
+        "interval": [
+          1.1170808966861598,
+          1.1170808966861598
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "completed_8",
+      "cost": {
+        "mean": 320064.0,
+        "mcse": 0.0,
+        "interval": [
+          320064.0,
+          320064.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.2185672514619883,
+        "mcse": 0.0,
+        "interval": [
+          1.2185672514619883,
+          1.2185672514619883
+        ]
+      },
+      "tests": {
+        "mean": 128,
+        "mcse": 0.0,
+        "interval": [
+          128.0,
+          128.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_1",
+      "cost": {
+        "mean": 270848.0,
+        "mcse": 0.0,
+        "interval": [
+          270848.0,
+          270848.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0311890838206628,
+        "mcse": 0.0,
+        "interval": [
+          1.0311890838206628,
+          1.0311890838206628
+        ]
+      },
+      "tests": {
+        "mean": 16,
+        "mcse": 0.0,
+        "interval": [
+          16.0,
+          16.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_11",
+      "cost": {
+        "mean": 352768.0,
+        "mcse": 0.0,
+        "interval": [
+          352768.0,
+          352768.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.3430799220272904,
+        "mcse": 0.0,
+        "interval": [
+          1.3430799220272904,
+          1.3430799220272904
+        ]
+      },
+      "tests": {
+        "mean": 176,
+        "mcse": 0.0,
+        "interval": [
+          176.0,
+          176.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_16",
+      "cost": {
+        "mean": 393728.0,
+        "mcse": 0.0,
+        "interval": [
+          393728.0,
+          393728.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.4990253411306043,
+        "mcse": 0.0,
+        "interval": [
+          1.4990253411306043,
+          1.4990253411306043
+        ]
+      },
+      "tests": {
+        "mean": 256,
+        "mcse": 0.0,
+        "interval": [
+          256.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_2",
+      "cost": {
+        "mean": 279040.0,
+        "mcse": 0.0,
+        "interval": [
+          279040.0,
+          279040.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0623781676413255,
+        "mcse": 0.0,
+        "interval": [
+          1.0623781676413255,
+          1.0623781676413255
+        ]
+      },
+      "tests": {
+        "mean": 32,
+        "mcse": 0.0,
+        "interval": [
+          32.0,
+          32.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_32",
+      "cost": {
+        "mean": 524800.0,
+        "mcse": 0.0,
+        "interval": [
+          524800.0,
+          524800.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.9980506822612085,
+        "mcse": 0.0,
+        "interval": [
+          1.9980506822612085,
+          1.9980506822612085
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 295424.0,
+        "mcse": 0.0,
+        "interval": [
+          295424.0,
+          295424.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.124756335282651,
+        "mcse": 0.0,
+        "interval": [
+          1.124756335282651,
+          1.124756335282651
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "deferred_8",
+      "cost": {
+        "mean": 328192.0,
+        "mcse": 0.0,
+        "interval": [
+          328192.0,
+          328192.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.2495126705653021,
+        "mcse": 0.0,
+        "interval": [
+          1.2495126705653021,
+          1.2495126705653021
+        ]
+      },
+      "tests": {
+        "mean": 128,
+        "mcse": 0.0,
+        "interval": [
+          128.0,
+          128.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 295424.0,
+        "mcse": 0.0,
+        "interval": [
+          295424.0,
+          295424.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.124756335282651,
+        "mcse": 0.0,
+        "interval": [
+          1.124756335282651,
+          1.124756335282651
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "raw",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "method": "test_defer",
+      "cost": {
+        "mean": 524800.0,
+        "mcse": 0.0,
+        "interval": [
+          524800.0,
+          524800.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.9980506822612085,
+        "mcse": 0.0,
+        "interval": [
+          1.9980506822612085,
+          1.9980506822612085
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_1",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_11",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_16",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_2",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_32",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_4",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "completed_8",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_1",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_11",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_16",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_2",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_32",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "deferred_8",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "raw",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 2.0,
+        "mcse": 0.0,
+        "interval": [
+          2.0,
+          2.0
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "method": "test_defer",
+      "cost": {
+        "mean": 131328.0,
+        "mcse": 0.0,
+        "interval": [
+          131328.0,
+          131328.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_1",
+      "cost": {
+        "mean": 266047.76,
+        "mcse": 122.43295185941611,
+        "interval": [
+          265807.79141435557,
+          266287.72858564445
+        ]
+      },
+      "normalized": {
+        "mean": 1.620029715510522,
+        "mcse": 0.0007455241125500301,
+        "interval": [
+          1.618568488249924,
+          1.6214909427711202
+        ]
+      },
+      "tests": {
+        "mean": 264.31,
+        "mcse": 5.935966303778683,
+        "interval": [
+          252.6755060445938,
+          275.94449395540624
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_11",
+      "cost": {
+        "mean": 267810.2,
+        "mcse": 301.01248405266443,
+        "interval": [
+          267220.2155312568,
+          268400.1844687432
+        ]
+      },
+      "normalized": {
+        "mean": 1.6307616426344504,
+        "mcse": 0.0018329384502427438,
+        "interval": [
+          1.6271690832719747,
+          1.6343542019969262
+        ]
+      },
+      "tests": {
+        "mean": 349.25,
+        "mcse": 4.1613754282142645,
+        "interval": [
+          341.09370416070004,
+          357.40629583929996
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_16",
+      "cost": {
+        "mean": 266560.62,
+        "mcse": 299.3873045694719,
+        "interval": [
+          265973.8208830438,
+          267147.4191169562
+        ]
+      },
+      "normalized": {
+        "mean": 1.623152645167576,
+        "mcse": 0.0018230423358916604,
+        "interval": [
+          1.6195794821892282,
+          1.6267258081459237
+        ]
+      },
+      "tests": {
+        "mean": 352.64,
+        "mcse": 3.0588675530448692,
+        "interval": [
+          346.64461959603204,
+          358.63538040396793
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_2",
+      "cost": {
+        "mean": 265881.09,
+        "mcse": 148.76458936687504,
+        "interval": [
+          265589.511404841,
+          266172.6685951591
+        ]
+      },
+      "normalized": {
+        "mean": 1.6190148212197975,
+        "mcse": 0.000905863877185277,
+        "interval": [
+          1.6172393280205144,
+          1.6207903144190805
+        ]
+      },
+      "tests": {
+        "mean": 144.8,
+        "mcse": 5.22441819292306,
+        "interval": [
+          134.5601403418708,
+          155.03985965812922
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_32",
+      "cost": {
+        "mean": 262639.2,
+        "mcse": 19.181051255672283,
+        "interval": [
+          262601.6051395389,
+          262676.79486046114
+        ]
+      },
+      "normalized": {
+        "mean": 1.5992741621200313,
+        "mcse": 0.00011679810049488707,
+        "interval": [
+          1.5990452378430613,
+          1.5995030863970012
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_4",
+      "cost": {
+        "mean": 267271.41,
+        "mcse": 221.33766018726163,
+        "interval": [
+          266837.58818603295,
+          267705.231813967
+        ]
+      },
+      "normalized": {
+        "mean": 1.6274808188815277,
+        "mcse": 0.0013477790102985041,
+        "interval": [
+          1.6248391720213426,
+          1.6301224657417128
+        ]
+      },
+      "tests": {
+        "mean": 201.2,
+        "mcse": 4.849742261192857,
+        "interval": [
+          191.694505168062,
+          210.70549483193798
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "completed_8",
+      "cost": {
+        "mean": 267842.22,
+        "mcse": 282.30374414016467,
+        "interval": [
+          267288.9046614852,
+          268395.5353385147
+        ]
+      },
+      "normalized": {
+        "mean": 1.6309566202260328,
+        "mcse": 0.00171901636874126,
+        "interval": [
+          1.6275873481432999,
+          1.6343258923087658
+        ]
+      },
+      "tests": {
+        "mean": 262.64,
+        "mcse": 4.663451706427527,
+        "interval": [
+          253.49963465540202,
+          271.78036534459795
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_1",
+      "cost": {
+        "mean": 266109.0,
+        "mcse": 123.76445043678412,
+        "interval": [
+          265866.4216771439,
+          266351.5783228561
+        ]
+      },
+      "normalized": {
+        "mean": 1.6204026208106002,
+        "mcse": 0.000753631932219311,
+        "interval": [
+          1.6189255022234503,
+          1.62187973939775
+        ]
+      },
+      "tests": {
+        "mean": 264.31,
+        "mcse": 5.935966303778683,
+        "interval": [
+          252.6755060445938,
+          275.94449395540624
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_11",
+      "cost": {
+        "mean": 269376.78,
+        "mcse": 319.5396377871949,
+        "interval": [
+          268750.4823099371,
+          270003.0776900629
+        ]
+      },
+      "normalized": {
+        "mean": 1.640300930436477,
+        "mcse": 0.0019457548092069062,
+        "interval": [
+          1.6364872510104316,
+          1.6441146098625226
+        ]
+      },
+      "tests": {
+        "mean": 349.25,
+        "mcse": 4.1613754282142645,
+        "interval": [
+          341.09370416070004,
+          357.40629583929996
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_16",
+      "cost": {
+        "mean": 268765.87,
+        "mcse": 309.1105933484034,
+        "interval": [
+          268160.0132370371,
+          269371.7267629629
+        ]
+      },
+      "normalized": {
+        "mean": 1.6365809504091973,
+        "mcse": 0.0018822498133549508,
+        "interval": [
+          1.6328917407750216,
+          1.640270160043373
+        ]
+      },
+      "tests": {
+        "mean": 352.64,
+        "mcse": 3.0588675530448692,
+        "interval": [
+          346.64461959603204,
+          358.63538040396793
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_2",
+      "cost": {
+        "mean": 265991.54,
+        "mcse": 151.29191024324635,
+        "interval": [
+          265695.0078559232,
+          266288.07214407675
+        ]
+      },
+      "normalized": {
+        "mean": 1.6196873782151209,
+        "mcse": 0.0009212533505653647,
+        "interval": [
+          1.6178817216480128,
+          1.621493034782229
+        ]
+      },
+      "tests": {
+        "mean": 144.8,
+        "mcse": 5.22441819292306,
+        "interval": [
+          134.5601403418708,
+          155.03985965812922
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_32",
+      "cost": {
+        "mean": 262519.6,
+        "mcse": 9.590525627836142,
+        "interval": [
+          262500.80256976944,
+          262538.3974302305
+        ]
+      },
+      "normalized": {
+        "mean": 1.5985458885424786,
+        "mcse": 5.839905024744316e-05,
+        "interval": [
+          1.5984314264039936,
+          1.5986603506809636
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 267630.04,
+        "mcse": 229.12405440518614,
+        "interval": [
+          267180.9568533658,
+          268079.12314663414
+        ]
+      },
+      "normalized": {
+        "mean": 1.6296646044427123,
+        "mcse": 0.0013951922642560538,
+        "interval": [
+          1.6269300276047705,
+          1.6323991812806542
+        ]
+      },
+      "tests": {
+        "mean": 201.2,
+        "mcse": 4.849742261192857,
+        "interval": [
+          191.694505168062,
+          210.70549483193798
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "deferred_8",
+      "cost": {
+        "mean": 268831.19,
+        "mcse": 291.070813937541,
+        "interval": [
+          268260.6912046824,
+          269401.6887953176
+        ]
+      },
+      "normalized": {
+        "mean": 1.6369786998246298,
+        "mcse": 0.001772401195547186,
+        "interval": [
+          1.6335047934813574,
+          1.6404526061679023
+        ]
+      },
+      "tests": {
+        "mean": 262.64,
+        "mcse": 4.663451706427527,
+        "interval": [
+          253.49963465540202,
+          271.78036534459795
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5993764614185502,
+        "mcse": 0.0,
+        "interval": [
+          1.5993764614185502,
+          1.5993764614185502
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 263505.6,
+        "mcse": 230.71024373801993,
+        "interval": [
+          263053.40792227344,
+          263957.7920777265
+        ]
+      },
+      "normalized": {
+        "mean": 1.604549883086516,
+        "mcse": 0.0014048509580695874,
+        "interval": [
+          1.6017963752086994,
+          1.6073033909643324
+        ]
+      },
+      "tests": {
+        "mean": 261.12,
+        "mcse": 22.350166790329677,
+        "interval": [
+          217.31367309095384,
+          304.92632690904617
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "raw",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5993764614185502,
+        "mcse": 0.0,
+        "interval": [
+          1.5993764614185502,
+          1.5993764614185502
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "method": "test_defer",
+      "cost": {
+        "mean": 262519.6,
+        "mcse": 9.590525627836142,
+        "interval": [
+          262500.80256976944,
+          262538.3974302305
+        ]
+      },
+      "normalized": {
+        "mean": 1.5985458885424786,
+        "mcse": 5.839905024744316e-05,
+        "interval": [
+          1.5984314264039936,
+          1.5986603506809636
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_1",
+      "cost": {
+        "mean": 170274.36,
+        "mcse": 1.7125514074714148,
+        "interval": [
+          170271.00339924134,
+          170277.71660075863
+        ]
+      },
+      "normalized": {
+        "mean": 1.0368421180826188,
+        "mcse": 1.0428143313228739e-05,
+        "interval": [
+          1.0368216789217248,
+          1.0368625572435128
+        ]
+      },
+      "tests": {
+        "mean": 264,
+        "mcse": 0.0,
+        "interval": [
+          264.0,
+          264.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_11",
+      "cost": {
+        "mean": 220037.56,
+        "mcse": 207.21872030404114,
+        "interval": [
+          219631.4113082041,
+          220443.7086917959
+        ]
+      },
+      "normalized": {
+        "mean": 1.339862383086516,
+        "mcse": 0.0012618053409004842,
+        "interval": [
+          1.337389244618351,
+          1.3423355215546808
+        ]
+      },
+      "tests": {
+        "mean": 344,
+        "mcse": 0.0,
+        "interval": [
+          344.0,
+          344.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_16",
+      "cost": {
+        "mean": 237596.16,
+        "mcse": 438.4131603126822,
+        "interval": [
+          236736.87020578716,
+          238455.44979421285
+        ]
+      },
+      "normalized": {
+        "mean": 1.4467809820732658,
+        "mcse": 0.002669604688186148,
+        "interval": [
+          1.4415485568844209,
+          1.4520134072621107
+        ]
+      },
+      "tests": {
+        "mean": 384,
+        "mcse": 0.0,
+        "interval": [
+          384.0,
+          384.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_2",
+      "cost": {
+        "mean": 176129.44,
+        "mcse": 6.850205629885659,
+        "interval": [
+          176116.01359696544,
+          176142.86640303457
+        ]
+      },
+      "normalized": {
+        "mean": 1.0724951286048323,
+        "mcse": 4.17125732529085e-05,
+        "interval": [
+          1.0724133719612565,
+          1.072576885248408
+        ]
+      },
+      "tests": {
+        "mean": 272,
+        "mcse": 0.0,
+        "interval": [
+          272.0,
+          272.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_32",
+      "cost": {
+        "mean": 260976.64,
+        "mcse": 1753.6526412507287,
+        "interval": [
+          257539.4808231486,
+          264413.79917685146
+        ]
+      },
+      "normalized": {
+        "mean": 1.5891504286827747,
+        "mcse": 0.010678418752744594,
+        "interval": [
+          1.5682207279273952,
+          1.6100801294381542
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_4",
+      "cost": {
+        "mean": 187253.76,
+        "mcse": 27.400822519542636,
+        "interval": [
+          187200.05438786172,
+          187307.4656121383
+        ]
+      },
+      "normalized": {
+        "mean": 1.1402338269680437,
+        "mcse": 0.00016685029301163456,
+        "interval": [
+          1.139906800393741,
+          1.1405608535423464
+        ]
+      },
+      "tests": {
+        "mean": 288,
+        "mcse": 0.0,
+        "interval": [
+          288.0,
+          288.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "completed_8",
+      "cost": {
+        "mean": 207159.04,
+        "mcse": 109.60329007817055,
+        "interval": [
+          206944.21755144678,
+          207373.86244855323
+        ]
+      },
+      "normalized": {
+        "mean": 1.2614419329696025,
+        "mcse": 0.0006674011720465377,
+        "interval": [
+          1.2601338266723914,
+          1.2627500392668136
+        ]
+      },
+      "tests": {
+        "mean": 320,
+        "mcse": 0.0,
+        "interval": [
+          320.0,
+          320.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_1",
+      "cost": {
+        "mean": 168287.18,
+        "mcse": 0.8562757037357074,
+        "interval": [
+          168285.50169962068,
+          168288.8583003793
+        ]
+      },
+      "normalized": {
+        "mean": 1.0247416942712393,
+        "mcse": 5.2140716566144016e-06,
+        "interval": [
+          1.0247314746907923,
+          1.0247519138516863
+        ]
+      },
+      "tests": {
+        "mean": 264,
+        "mcse": 0.0,
+        "interval": [
+          264.0,
+          264.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_11",
+      "cost": {
+        "mean": 205308.78,
+        "mcse": 103.60936015202057,
+        "interval": [
+          205105.70565410203,
+          205511.85434589797
+        ]
+      },
+      "normalized": {
+        "mean": 1.2501752484411535,
+        "mcse": 0.000630902670450241,
+        "interval": [
+          1.248938679207071,
+          1.251411817675236
+        ]
+      },
+      "tests": {
+        "mean": 344,
+        "mcse": 0.0,
+        "interval": [
+          344.0,
+          344.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_16",
+      "cost": {
+        "mean": 221358.08,
+        "mcse": 219.2065801563411,
+        "interval": [
+          220928.43510289356,
+          221787.7248971064
+        ]
+      },
+      "normalized": {
+        "mean": 1.3479033515198753,
+        "mcse": 0.0013348023440930743,
+        "interval": [
+          1.3452871389254528,
+          1.3505195641142977
+        ]
+      },
+      "tests": {
+        "mean": 384,
+        "mcse": 0.0,
+        "interval": [
+          384.0,
+          384.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_2",
+      "cost": {
+        "mean": 172284.72,
+        "mcse": 3.4251028149428295,
+        "interval": [
+          172278.0067984827,
+          172291.4332015173
+        ]
+      },
+      "normalized": {
+        "mean": 1.0490836905689789,
+        "mcse": 2.0856286626454194e-05,
+        "interval": [
+          1.049042812247191,
+          1.0491245688907667
+        ]
+      },
+      "tests": {
+        "mean": 272,
+        "mcse": 0.0,
+        "interval": [
+          272.0,
+          272.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_32",
+      "cost": {
+        "mean": 261688.32,
+        "mcse": 876.8263206253644,
+        "interval": [
+          259969.74041157428,
+          263406.8995884257
+        ]
+      },
+      "normalized": {
+        "mean": 1.5934840218238504,
+        "mcse": 0.005339209376372299,
+        "interval": [
+          1.5830191714461608,
+          1.60394887220154
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 180082.88,
+        "mcse": 13.700411259771318,
+        "interval": [
+          180056.02719393084,
+          180109.73280606917
+        ]
+      },
+      "normalized": {
+        "mean": 1.0965685892439594,
+        "mcse": 8.342514650581649e-05,
+        "interval": [
+          1.096405075956808,
+          1.0967321025311108
+        ]
+      },
+      "tests": {
+        "mean": 288,
+        "mcse": 0.0,
+        "interval": [
+          288.0,
+          288.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "deferred_8",
+      "cost": {
+        "mean": 194891.52,
+        "mcse": 54.80164503908527,
+        "interval": [
+          194784.10877572338,
+          194998.9312242766
+        ]
+      },
+      "normalized": {
+        "mean": 1.186742010911925,
+        "mcse": 0.0003337005860232674,
+        "interval": [
+          1.1860879577633194,
+          1.1873960640605308
+        ]
+      },
+      "tests": {
+        "mean": 320,
+        "mcse": 0.0,
+        "interval": [
+          320.0,
+          320.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 164224.0,
+        "mcse": 0.0,
+        "interval": [
+          164224.0,
+          164224.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 256,
+        "mcse": 0.0,
+        "interval": [
+          256.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 262626.88,
+        "mcse": 13.700411259771318,
+        "interval": [
+          262600.0271939309,
+          262653.73280606914
+        ]
+      },
+      "normalized": {
+        "mean": 1.5991991426344505,
+        "mcse": 8.342514650581656e-05,
+        "interval": [
+          1.5990356293472991,
+          1.5993626559216019
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "raw",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5993764614185502,
+        "mcse": 0.0,
+        "interval": [
+          1.5993764614185502,
+          1.5993764614185502
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "method": "test_defer",
+      "cost": {
+        "mean": 261688.32,
+        "mcse": 876.8263206253644,
+        "interval": [
+          259969.74041157428,
+          263406.8995884257
+        ]
+      },
+      "normalized": {
+        "mean": 1.5934840218238504,
+        "mcse": 0.005339209376372299,
+        "interval": [
+          1.5830191714461608,
+          1.60394887220154
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_1",
+      "cost": {
+        "mean": 237080.65,
+        "mcse": 1064.6295493022326,
+        "interval": [
+          234993.97608336763,
+          239167.32391663236
+        ]
+      },
+      "normalized": {
+        "mean": 1.4436419159197194,
+        "mcse": 0.00648278905216188,
+        "interval": [
+          1.430935649377482,
+          1.4563481824619566
+        ]
+      },
+      "tests": {
+        "mean": 267.72,
+        "mcse": 4.852367536272444,
+        "interval": [
+          258.20935962890604,
+          277.230640371094
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_11",
+      "cost": {
+        "mean": 240462.16,
+        "mcse": 384.5751933463386,
+        "interval": [
+          239708.3926210412,
+          241215.92737895882
+        ]
+      },
+      "normalized": {
+        "mean": 1.4642327552611067,
+        "mcse": 0.0023417721730461974,
+        "interval": [
+          1.4596428818019362,
+          1.4688226287202772
+        ]
+      },
+      "tests": {
+        "mean": 342.95,
+        "mcse": 0.6919997372569128,
+        "interval": [
+          341.5936805149764,
+          344.30631948502355
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_16",
+      "cost": {
+        "mean": 249629.23,
+        "mcse": 420.8831385721498,
+        "interval": [
+          248804.2990483986,
+          250454.16095160143
+        ]
+      },
+      "normalized": {
+        "mean": 1.5200532808846454,
+        "mcse": 0.0025628601091932353,
+        "interval": [
+          1.5150300750706267,
+          1.5250764866986641
+        ]
+      },
+      "tests": {
+        "mean": 384,
+        "mcse": 0.0,
+        "interval": [
+          384.0,
+          384.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_2",
+      "cost": {
+        "mean": 239402.14,
+        "mcse": 974.0257714446695,
+        "interval": [
+          237493.04948796847,
+          241311.23051203156
+        ]
+      },
+      "normalized": {
+        "mean": 1.4577780348791893,
+        "mcse": 0.005931080545137552,
+        "interval": [
+          1.4461531170107198,
+          1.4694029527476589
+        ]
+      },
+      "tests": {
+        "mean": 179.9,
+        "mcse": 4.791185087789298,
+        "interval": [
+          170.50927722793298,
+          189.29072277206703
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_32",
+      "cost": {
+        "mean": 262120.02,
+        "mcse": 950.2616696489658,
+        "interval": [
+          260257.507127488,
+          263982.53287251195
+        ]
+      },
+      "normalized": {
+        "mean": 1.5961127484411535,
+        "mcse": 0.0057863751318258366,
+        "interval": [
+          1.5847714531827748,
+          1.6074540436995322
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_4",
+      "cost": {
+        "mean": 233450.68,
+        "mcse": 768.027205941734,
+        "interval": [
+          231945.34667635418,
+          234956.0133236458
+        ]
+      },
+      "normalized": {
+        "mean": 1.421538143024162,
+        "mcse": 0.00467670502448932,
+        "interval": [
+          1.412371801176163,
+          1.430704484872161
+        ]
+      },
+      "tests": {
+        "mean": 242.64,
+        "mcse": 3.935323584811256,
+        "interval": [
+          234.92676577376992,
+          250.35323422623006
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "completed_8",
+      "cost": {
+        "mean": 235759.77,
+        "mcse": 491.9970951000308,
+        "interval": [
+          234795.45569360393,
+          236724.08430639605
+        ]
+      },
+      "normalized": {
+        "mean": 1.4355987553585348,
+        "mcse": 0.002995890339414645,
+        "interval": [
+          1.429726810293282,
+          1.4414707004237874
+        ]
+      },
+      "tests": {
+        "mean": 307.04,
+        "mcse": 1.8502481406066003,
+        "interval": [
+          303.41351364441107,
+          310.666486355589
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_1",
+      "cost": {
+        "mean": 236593.87,
+        "mcse": 1085.080899432914,
+        "interval": [
+          234467.11143711148,
+          238720.6285628885
+        ]
+      },
+      "normalized": {
+        "mean": 1.4406777937451285,
+        "mcse": 0.0066073223124081355,
+        "interval": [
+          1.4277274420128085,
+          1.4536281454774485
+        ]
+      },
+      "tests": {
+        "mean": 267.72,
+        "mcse": 4.852367536272444,
+        "interval": [
+          258.20935962890604,
+          277.230640371094
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_11",
+      "cost": {
+        "mean": 233296.54,
+        "mcse": 364.5401906373274,
+        "interval": [
+          232582.04122635085,
+          234011.03877364917
+        ]
+      },
+      "normalized": {
+        "mean": 1.4205995469602495,
+        "mcse": 0.002219774153822386,
+        "interval": [
+          1.4162487896187577,
+          1.4249503043017413
+        ]
+      },
+      "tests": {
+        "mean": 342.95,
+        "mcse": 0.6919997372569128,
+        "interval": [
+          341.5936805149764,
+          344.30631948502355
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_16",
+      "cost": {
+        "mean": 241468.87,
+        "mcse": 344.1908686640556,
+        "interval": [
+          240794.25589741845,
+          242143.48410258154
+        ]
+      },
+      "normalized": {
+        "mean": 1.4703628580475447,
+        "mcse": 0.0020958621679173298,
+        "interval": [
+          1.4662549681984267,
+          1.4744707478966628
+        ]
+      },
+      "tests": {
+        "mean": 384,
+        "mcse": 0.0,
+        "interval": [
+          384.0,
+          384.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_2",
+      "cost": {
+        "mean": 238538.24,
+        "mcse": 1005.3011222956477,
+        "interval": [
+          236567.84980030052,
+          240508.63019969946
+        ]
+      },
+      "normalized": {
+        "mean": 1.4525175370226033,
+        "mcse": 0.006121523786387178,
+        "interval": [
+          1.4405193504012845,
+          1.4645157236439221
+        ]
+      },
+      "tests": {
+        "mean": 179.9,
+        "mcse": 4.791185087789298,
+        "interval": [
+          170.50927722793298,
+          189.29072277206703
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_32",
+      "cost": {
+        "mean": 262260.01,
+        "mcse": 475.1308348244829,
+        "interval": [
+          261328.75356374402,
+          263191.266436256
+        ]
+      },
+      "normalized": {
+        "mean": 1.5969651817030397,
+        "mcse": 0.0028931875659129174,
+        "interval": [
+          1.5912945340738505,
+          1.602635829332229
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 231081.27,
+        "mcse": 810.4964729707217,
+        "interval": [
+          229492.69691297738,
+          232669.8430870226
+        ]
+      },
+      "normalized": {
+        "mean": 1.4071102274941543,
+        "mcse": 0.004935310752208702,
+        "interval": [
+          1.3974370184198253,
+          1.4167834365684833
+        ]
+      },
+      "tests": {
+        "mean": 242.64,
+        "mcse": 3.935323584811256,
+        "interval": [
+          234.92676577376992,
+          250.35323422623006
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "deferred_8",
+      "cost": {
+        "mean": 230357.84,
+        "mcse": 525.057757230843,
+        "interval": [
+          229328.72679582753,
+          231386.95320417246
+        ]
+      },
+      "normalized": {
+        "mean": 1.402705085736555,
+        "mcse": 0.003197204776590772,
+        "interval": [
+          1.3964385643744373,
+          1.4089716070986729
+        ]
+      },
+      "tests": {
+        "mean": 307.04,
+        "mcse": 1.8502481406066003,
+        "interval": [
+          303.41351364441107,
+          310.666486355589
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 209308.44,
+        "mcse": 6.604197012644169,
+        "interval": [
+          209295.49577385522,
+          209321.3842261448
+        ]
+      },
+      "normalized": {
+        "mean": 1.2745301539360874,
+        "mcse": 4.021456676639315e-05,
+        "interval": [
+          1.2744513333852252,
+          1.2746089744869495
+        ]
+      },
+      "tests": {
+        "mean": 256,
+        "mcse": 0.0,
+        "interval": [
+          256.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 262928.9,
+        "mcse": 364.11530017040184,
+        "interval": [
+          262215.23401166603,
+          263642.565988334
+        ]
+      },
+      "normalized": {
+        "mean": 1.6010382160950896,
+        "mcse": 0.002217186892113222,
+        "interval": [
+          1.5966925297865477,
+          1.6053839024036314
+        ]
+      },
+      "tests": {
+        "mean": 292.48,
+        "mcse": 22.508344042046975,
+        "interval": [
+          248.36364567758795,
+          336.5963543224121
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "raw",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5993764614185502,
+        "mcse": 0.0,
+        "interval": [
+          1.5993764614185502,
+          1.5993764614185502
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "method": "test_defer",
+      "cost": {
+        "mean": 262260.01,
+        "mcse": 475.1308348244829,
+        "interval": [
+          261328.75356374402,
+          263191.266436256
+        ]
+      },
+      "normalized": {
+        "mean": 1.5969651817030397,
+        "mcse": 0.0028931875659129174,
+        "interval": [
+          1.5912945340738505,
+          1.602635829332229
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_1",
+      "cost": {
+        "mean": 264647.0,
+        "mcse": 415.3403800657135,
+        "interval": [
+          263832.9328550712,
+          265461.0671449288
+        ]
+      },
+      "normalized": {
+        "mean": 1.611500146141855,
+        "mcse": 0.002529108900439117,
+        "interval": [
+          1.6065430926969944,
+          1.6164571995867156
+        ]
+      },
+      "tests": {
+        "mean": 260.28,
+        "mcse": 5.525808684361197,
+        "interval": [
+          249.44941497865202,
+          271.1105850213479
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_11",
+      "cost": {
+        "mean": 265211.36,
+        "mcse": 376.6236951943122,
+        "interval": [
+          264473.1775574191,
+          265949.54244258086
+        ]
+      },
+      "normalized": {
+        "mean": 1.6149366718628215,
+        "mcse": 0.0022933535609552325,
+        "interval": [
+          1.6104416988833492,
+          1.6194316448422938
+        ]
+      },
+      "tests": {
+        "mean": 342.11,
+        "mcse": 4.126115276228631,
+        "interval": [
+          334.0228140585919,
+          350.1971859414081
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_16",
+      "cost": {
+        "mean": 264787.08,
+        "mcse": 354.59826598332916,
+        "interval": [
+          264092.0673986727,
+          265482.09260132734
+        ]
+      },
+      "normalized": {
+        "mean": 1.6123531274356977,
+        "mcse": 0.002159235349177521,
+        "interval": [
+          1.6081210261513097,
+          1.6165852287200857
+        ]
+      },
+      "tests": {
+        "mean": 354.88,
+        "mcse": 2.59670653876884,
+        "interval": [
+          349.79045518401307,
+          359.9695448159869
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_2",
+      "cost": {
+        "mean": 264659.4,
+        "mcse": 346.63805214072966,
+        "interval": [
+          263979.9894178042,
+          265338.8105821959
+        ]
+      },
+      "normalized": {
+        "mean": 1.6115756527669525,
+        "mcse": 0.002110763665120382,
+        "interval": [
+          1.6074385559833164,
+          1.6157127495505885
+        ]
+      },
+      "tests": {
+        "mean": 149.9,
+        "mcse": 4.995543468478134,
+        "interval": [
+          140.10873480178287,
+          159.69126519821714
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_32",
+      "cost": {
+        "mean": 262833.28,
+        "mcse": 250.10704216677738,
+        "interval": [
+          262343.07019735314,
+          263323.4898026469
+        ]
+      },
+      "normalized": {
+        "mean": 1.600455962587685,
+        "mcse": 0.001522962795734954,
+        "interval": [
+          1.5974709555080446,
+          1.6034409696673255
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_4",
+      "cost": {
+        "mean": 265945.65,
+        "mcse": 369.73566762505,
+        "interval": [
+          265220.96809145494,
+          266670.3319085451
+        ]
+      },
+      "normalized": {
+        "mean": 1.6194079428098207,
+        "mcse": 0.0022514106806864414,
+        "interval": [
+          1.6149951778756753,
+          1.6238207077439661
+        ]
+      },
+      "tests": {
+        "mean": 188.6,
+        "mcse": 4.731967365854835,
+        "interval": [
+          179.3253439629245,
+          197.87465603707548
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "completed_8",
+      "cost": {
+        "mean": 266011.15,
+        "mcse": 376.1932891251893,
+        "interval": [
+          265273.81115331466,
+          266748.4888466854
+        ]
+      },
+      "normalized": {
+        "mean": 1.619806788289166,
+        "mcse": 0.0022907327133987075,
+        "interval": [
+          1.6153169521709045,
+          1.6242966244074275
+        ]
+      },
+      "tests": {
+        "mean": 254.72,
+        "mcse": 4.896960096000189,
+        "interval": [
+          245.12195821183963,
+          264.3180417881604
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_1",
+      "cost": {
+        "mean": 264682.86,
+        "mcse": 422.52776682889623,
+        "interval": [
+          263854.70557701535,
+          265511.0144229846
+        ]
+      },
+      "normalized": {
+        "mean": 1.6117185064302417,
+        "mcse": 0.0025728746518712013,
+        "interval": [
+          1.6066756721125741,
+          1.6167613407479093
+        ]
+      },
+      "tests": {
+        "mean": 260.28,
+        "mcse": 5.525808684361197,
+        "interval": [
+          249.44941497865202,
+          271.1105850213479
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_11",
+      "cost": {
+        "mean": 265796.81,
+        "mcse": 414.86709340571844,
+        "interval": [
+          264983.6704969248,
+          266609.9495030752
+        ]
+      },
+      "normalized": {
+        "mean": 1.6185016197388933,
+        "mcse": 0.002526226942503645,
+        "interval": [
+          1.6135502149315861,
+          1.6234530245462004
+        ]
+      },
+      "tests": {
+        "mean": 342.11,
+        "mcse": 4.126115276228631,
+        "interval": [
+          334.0228140585919,
+          350.1971859414081
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_16",
+      "cost": {
+        "mean": 265632.81,
+        "mcse": 373.32401468213084,
+        "interval": [
+          264901.094931223,
+          266364.525068777
+        ]
+      },
+      "normalized": {
+        "mean": 1.61750298372954,
+        "mcse": 0.0022732610013282513,
+        "interval": [
+          1.6130473921669366,
+          1.6219585752921435
+        ]
+      },
+      "tests": {
+        "mean": 354.88,
+        "mcse": 2.59670653876884,
+        "interval": [
+          349.79045518401307,
+          359.9695448159869
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_2",
+      "cost": {
+        "mean": 264721.18,
+        "mcse": 356.4836424711447,
+        "interval": [
+          264022.4720607565,
+          265419.88793924346
+        ]
+      },
+      "normalized": {
+        "mean": 1.6119518462587685,
+        "mcse": 0.002170715866567278,
+        "interval": [
+          1.6076972431602967,
+          1.6162064493572403
+        ]
+      },
+      "tests": {
+        "mean": 149.9,
+        "mcse": 4.995543468478134,
+        "interval": [
+          140.10873480178287,
+          159.69126519821714
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_32",
+      "cost": {
+        "mean": 262616.64,
+        "mcse": 125.05352108338869,
+        "interval": [
+          262371.53509867657,
+          262861.74490132346
+        ]
+      },
+      "normalized": {
+        "mean": 1.5991367887763055,
+        "mcse": 0.0007614813978674782,
+        "interval": [
+          1.5976442852364852,
+          1.6006292923161258
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 266150.26,
+        "mcse": 390.933488264263,
+        "interval": [
+          265384.03036300204,
+          266916.489636998
+        ]
+      },
+      "normalized": {
+        "mean": 1.6206538630163678,
+        "mcse": 0.0023804893819676966,
+        "interval": [
+          1.615988103827711,
+          1.6253196222050246
+        ]
+      },
+      "tests": {
+        "mean": 188.6,
+        "mcse": 4.731967365854835,
+        "interval": [
+          179.3253439629245,
+          197.87465603707548
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "deferred_8",
+      "cost": {
+        "mean": 266507.94,
+        "mcse": 408.86579083255583,
+        "interval": [
+          265706.5630499682,
+          267309.3169500318
+        ]
+      },
+      "normalized": {
+        "mean": 1.622831863795791,
+        "mcse": 0.0024896835470610617,
+        "interval": [
+          1.6179520840435513,
+          1.6277116435480308
+        ]
+      },
+      "tests": {
+        "mean": 254.72,
+        "mcse": 4.896960096000189,
+        "interval": [
+          245.12195821183963,
+          264.3180417881604
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 248515.3,
+        "mcse": 6.967435074340594,
+        "interval": [
+          248501.64382725427,
+          248528.9561727457
+        ]
+      },
+      "normalized": {
+        "mean": 1.513270289360873,
+        "mcse": 4.242641193942763e-05,
+        "interval": [
+          1.5131871335934717,
+          1.5133534451282742
+        ]
+      },
+      "tests": {
+        "mean": 256,
+        "mcse": 0.0,
+        "interval": [
+          256.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 264551.41,
+        "mcse": 282.54204732046594,
+        "interval": [
+          263997.6275872519,
+          265105.19241274806
+        ]
+      },
+      "normalized": {
+        "mean": 1.6109180753117693,
+        "mcse": 0.0017204674549424312,
+        "interval": [
+          1.6075459591000822,
+          1.6142901915234564
+        ]
+      },
+      "tests": {
+        "mean": 207.36,
+        "mcse": 21.00341251734435,
+        "interval": [
+          166.19331146600507,
+          248.52668853399496
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "raw",
+      "cost": {
+        "mean": 262656.0,
+        "mcse": 0.0,
+        "interval": [
+          262656.0,
+          262656.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5993764614185502,
+        "mcse": 0.0,
+        "interval": [
+          1.5993764614185502,
+          1.5993764614185502
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "method": "test_defer",
+      "cost": {
+        "mean": 262616.64,
+        "mcse": 125.05352108338869,
+        "interval": [
+          262371.53509867657,
+          262861.74490132346
+        ]
+      },
+      "normalized": {
+        "mean": 1.5991367887763055,
+        "mcse": 0.0007614813978674782,
+        "interval": [
+          1.5976442852364852,
+          1.6006292923161258
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "completed_4",
+      "cost": {
+        "mean": 51921.6,
+        "mcse": 31.17605919077436,
+        "interval": [
+          51860.49492398608,
+          51982.70507601392
+        ]
+      },
+      "normalized": {
+        "mean": 1.2617029548989114,
+        "mcse": 0.0007575830868675738,
+        "interval": [
+          1.260218092048651,
+          1.2631878177491718
+        ]
+      },
+      "tests": {
+        "mean": 160,
+        "mcse": 0.0,
+        "interval": [
+          160.0,
+          160.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 57984.9,
+        "mcse": 95.47668127174649,
+        "interval": [
+          57797.76570470738,
+          58172.03429529262
+        ]
+      },
+      "normalized": {
+        "mean": 1.4090420878693624,
+        "mcse": 0.0023200982035319435,
+        "interval": [
+          1.4044946953904398,
+          1.413589480348285
+        ]
+      },
+      "tests": {
+        "mean": 184,
+        "mcse": 0.0,
+        "interval": [
+          184.0,
+          184.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 48832.8,
+        "mcse": 15.58802959538718,
+        "interval": [
+          48802.24746199304,
+          48863.35253800696
+        ]
+      },
+      "normalized": {
+        "mean": 1.186644634525661,
+        "mcse": 0.0003787915434337871,
+        "interval": [
+          1.1859022031005306,
+          1.1873870659507912
+        ]
+      },
+      "tests": {
+        "mean": 160,
+        "mcse": 0.0,
+        "interval": [
+          160.0,
+          160.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 53922.45,
+        "mcse": 47.73834063587324,
+        "interval": [
+          53828.88285235369,
+          54016.01714764631
+        ]
+      },
+      "normalized": {
+        "mean": 1.3103239210730948,
+        "mcse": 0.0011600491017659709,
+        "interval": [
+          1.3080502248336334,
+          1.3125976173125562
+        ]
+      },
+      "tests": {
+        "mean": 184,
+        "mcse": 0.0,
+        "interval": [
+          184.0,
+          184.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 41152.0,
+        "mcse": 0.0,
+        "interval": [
+          41152.0,
+          41152.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 128,
+        "mcse": 0.0,
+        "interval": [
+          128.0,
+          128.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 65776.8,
+        "mcse": 15.58802959538718,
+        "interval": [
+          65746.24746199304,
+          65807.35253800696
+        ]
+      },
+      "normalized": {
+        "mean": 1.5983864696734058,
+        "mcse": 0.0003787915434337861,
+        "interval": [
+          1.5976440382482755,
+          1.5991289010985361
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "method": "raw",
+      "cost": {
+        "mean": 65792.0,
+        "mcse": 0.0,
+        "interval": [
+          65792.0,
+          65792.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.598755832037325,
+        "mcse": 0.0,
+        "interval": [
+          1.598755832037325,
+          1.598755832037325
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "completed_4",
+      "cost": {
+        "mean": 703724.8,
+        "mcse": 31.060137173105357,
+        "interval": [
+          703663.9221311407,
+          703785.6778688594
+        ]
+      },
+      "normalized": {
+        "mean": 1.0725419430355052,
+        "mcse": 4.733853329397058e-05,
+        "interval": [
+          1.072449159510249,
+          1.0726347265607614
+        ]
+      },
+      "tests": {
+        "mean": 544,
+        "mcse": 0.0,
+        "interval": [
+          544.0,
+          544.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 827660.8,
+        "mcse": 496.9621947696857,
+        "interval": [
+          826686.7540982515,
+          828634.8459017486
+        ]
+      },
+      "normalized": {
+        "mean": 1.2614319157237612,
+        "mcse": 0.0007574165327035063,
+        "interval": [
+          1.2599473793196623,
+          1.2629164521278602
+        ]
+      },
+      "tests": {
+        "mean": 640,
+        "mcse": 0.0,
+        "interval": [
+          640.0,
+          640.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 688366.4,
+        "mcse": 15.530068586552678,
+        "interval": [
+          688335.9610655704,
+          688396.8389344297
+        ]
+      },
+      "normalized": {
+        "mean": 1.04913431525556,
+        "mcse": 2.3669266646984234e-05,
+        "interval": [
+          1.0490879234929318,
+          1.049180707018188
+        ]
+      },
+      "tests": {
+        "mean": 544,
+        "mcse": 0.0,
+        "interval": [
+          544.0,
+          544.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 778726.4,
+        "mcse": 248.48109738484285,
+        "interval": [
+          778239.3770491257,
+          779213.4229508743
+        ]
+      },
+      "normalized": {
+        "mean": 1.186851346078814,
+        "mcse": 0.00037870826635175305,
+        "interval": [
+          1.1861090778767645,
+          1.1875936142808634
+        ]
+      },
+      "tests": {
+        "mean": 640,
+        "mcse": 0.0,
+        "interval": [
+          640.0,
+          640.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 656128.0,
+        "mcse": 0.0,
+        "interval": [
+          656128.0,
+          656128.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 1049566.4,
+        "mcse": 15.530068586552678,
+        "interval": [
+          1049535.9610655704,
+          1049596.8389344295
+        ]
+      },
+      "normalized": {
+        "mean": 1.5996366562621926,
+        "mcse": 2.3669266646984847e-05,
+        "interval": [
+          1.5995902644995645,
+          1.5996830480248208
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "method": "raw",
+      "cost": {
+        "mean": 1049600.0,
+        "mcse": 0.0,
+        "interval": [
+          1049600.0,
+          1049600.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5996878657822864,
+        "mcse": 0.0,
+        "interval": [
+          1.5996878657822864,
+          1.5996878657822864
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "completed_4",
+      "cost": {
+        "mean": 10683925.76,
+        "mcse": 25.88280159066669,
+        "interval": [
+          10683875.029708883,
+          10683976.490291117
+        ]
+      },
+      "normalized": {
+        "mean": 1.0186001415600898,
+        "mcse": 2.4676533660442466e-06,
+        "interval": [
+          1.0185953049594925,
+          1.0186049781606872
+        ]
+      },
+      "tests": {
+        "mean": 2080,
+        "mcse": 0.0,
+        "interval": [
+          2080.0,
+          2080.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 12343457.16,
+        "mcse": 2719.311842119419,
+        "interval": [
+          12338127.308789447,
+          12348787.011210553
+        ]
+      },
+      "normalized": {
+        "mean": 1.176819035713414,
+        "mcse": 0.0002592578317699645,
+        "interval": [
+          1.176310890363145,
+          1.1773271810636832
+        ]
+      },
+      "tests": {
+        "mean": 2376,
+        "mcse": 0.0,
+        "interval": [
+          2376.0,
+          2376.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 10619394.88,
+        "mcse": 12.941400795333346,
+        "interval": [
+          10619369.514854442,
+          10619420.24514556
+        ]
+      },
+      "normalized": {
+        "mean": 1.01244779971688,
+        "mcse": 1.2338266830223994e-06,
+        "interval": [
+          1.0124453814165812,
+          1.0124502180171786
+        ]
+      },
+      "tests": {
+        "mean": 2080,
+        "mcse": 0.0,
+        "interval": [
+          2080.0,
+          2080.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 11778830.58,
+        "mcse": 1359.6559210597095,
+        "interval": [
+          11776165.654394723,
+          11781495.505605277
+        ]
+      },
+      "normalized": {
+        "mean": 1.1229878198068193,
+        "mcse": 0.00012962891588498253,
+        "interval": [
+          1.1227337471316847,
+          1.1232418924819538
+        ]
+      },
+      "tests": {
+        "mean": 2376,
+        "mcse": 0.0,
+        "interval": [
+          2376.0,
+          2376.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 10488832.0,
+        "mcse": 0.0,
+        "interval": [
+          10488832.0,
+          10488832.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.0,
+        "mcse": 0.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "tests": {
+        "mean": 2048,
+        "mcse": 0.0,
+        "interval": [
+          2048.0,
+          2048.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 16781298.88,
+        "mcse": 12.941400795333346,
+        "interval": [
+          16781273.51485444,
+          16781324.24514556
+        ]
+      },
+      "normalized": {
+        "mean": 1.5999206470272382,
+        "mcse": 1.2338266830223994e-06,
+        "interval": [
+          1.5999182287269396,
+          1.599923065327537
+        ]
+      },
+      "tests": {
+        "mean": 64,
+        "mcse": 0.0,
+        "interval": [
+          64.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "method": "raw",
+      "cost": {
+        "mean": 16781312.0,
+        "mcse": 0.0,
+        "interval": [
+          16781312.0,
+          16781312.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.59992189788148,
+        "mcse": 0.0,
+        "interval": [
+          1.59992189788148,
+          1.59992189788148
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "completed_4",
+      "cost": {
+        "mean": 60791.9,
+        "mcse": 198.9682876615002,
+        "interval": [
+          60401.922156183464,
+          61181.87784381654
+        ]
+      },
+      "normalized": {
+        "mean": 1.4772526244167963,
+        "mcse": 0.0048349603339205936,
+        "interval": [
+          1.467776102162312,
+          1.4867291466712806
+        ]
+      },
+      "tests": {
+        "mean": 139.96,
+        "mcse": 1.5165031546890426,
+        "interval": [
+          136.98765381680948,
+          142.93234618319053
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 62099.93,
+        "mcse": 131.01405989396326,
+        "interval": [
+          61843.14244260783,
+          62356.71755739217
+        ]
+      },
+      "normalized": {
+        "mean": 1.5090379568429237,
+        "mcse": 0.003183662030860305,
+        "interval": [
+          1.5027979792624375,
+          1.51527793442341
+        ]
+      },
+      "tests": {
+        "mean": 184.72,
+        "mcse": 0.6607433830026739,
+        "interval": [
+          183.42494296931477,
+          186.01505703068523
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 59818.79,
+        "mcse": 221.1051636505337,
+        "interval": [
+          59385.423879244954,
+          60252.15612075505
+        ]
+      },
+      "normalized": {
+        "mean": 1.4536059000777606,
+        "mcse": 0.005372889863203093,
+        "interval": [
+          1.4430750359458826,
+          1.4641367642096386
+        ]
+      },
+      "tests": {
+        "mean": 139.96,
+        "mcse": 1.5165031546890426,
+        "interval": [
+          136.98765381680948,
+          142.93234618319053
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 60266.92,
+        "mcse": 139.09363366183416,
+        "interval": [
+          59994.29647802281,
+          60539.54352197719
+        ]
+      },
+      "normalized": {
+        "mean": 1.4644955287713841,
+        "mcse": 0.003379996929962921,
+        "interval": [
+          1.4578707347886568,
+          1.4711203227541114
+        ]
+      },
+      "tests": {
+        "mean": 184.72,
+        "mcse": 0.6607433830026739,
+        "interval": [
+          183.42494296931477,
+          186.01505703068523
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 52429.06,
+        "mcse": 2.3912221633180457,
+        "interval": [
+          52424.373204559895,
+          52433.7467954401
+        ]
+      },
+      "normalized": {
+        "mean": 1.2740343118195956,
+        "mcse": 5.810707045387883e-05,
+        "interval": [
+          1.273920421961506,
+          1.2741482016776853
+        ]
+      },
+      "tests": {
+        "mean": 128,
+        "mcse": 0.0,
+        "interval": [
+          128.0,
+          128.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 66127.25,
+        "mcse": 118.72695044776592,
+        "interval": [
+          65894.54517712237,
+          66359.95482287763
+        ]
+      },
+      "normalized": {
+        "mean": 1.6069024591757388,
+        "mcse": 0.0028850833604142185,
+        "interval": [
+          1.601247695789327,
+          1.6125572225621507
+        ]
+      },
+      "tests": {
+        "mean": 158.08,
+        "mcse": 9.646433160877276,
+        "interval": [
+          139.17299100468054,
+          176.98700899531948
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "method": "raw",
+      "cost": {
+        "mean": 65792.0,
+        "mcse": 0.0,
+        "interval": [
+          65792.0,
+          65792.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.598755832037325,
+        "mcse": 0.0,
+        "interval": [
+          1.598755832037325,
+          1.598755832037325
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "completed_4",
+      "cost": {
+        "mean": 920186.39,
+        "mcse": 3351.9854886228823,
+        "interval": [
+          913616.4984422992,
+          926756.2815577008
+        ]
+      },
+      "normalized": {
+        "mean": 1.4024495068035505,
+        "mcse": 0.005108737149798336,
+        "interval": [
+          1.3924363819899457,
+          1.4124626316171554
+        ]
+      },
+      "tests": {
+        "mean": 442,
+        "mcse": 8.591750800516843,
+        "interval": [
+          425.16016843098697,
+          458.83983156901303
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 933593.86,
+        "mcse": 998.7922244795502,
+        "interval": [
+          931636.2272400201,
+          935551.4927599799
+        ]
+      },
+      "normalized": {
+        "mean": 1.422883736100273,
+        "mcse": 0.0015222520978826544,
+        "interval": [
+          1.419900121988423,
+          1.425867350212123
+        ]
+      },
+      "tests": {
+        "mean": 634.72,
+        "mcse": 2.034752609487989,
+        "interval": [
+          630.7318848854036,
+          638.7081151145965
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 915190.32,
+        "mcse": 3470.5905542906257,
+        "interval": [
+          908387.9625135903,
+          921992.6774864095
+        ]
+      },
+      "normalized": {
+        "mean": 1.3948350321888412,
+        "mcse": 0.005289502283534044,
+        "interval": [
+          1.3844676077131144,
+          1.405202456664568
+        ]
+      },
+      "tests": {
+        "mean": 442,
+        "mcse": 8.591750800516843,
+        "interval": [
+          425.16016843098697,
+          458.83983156901303
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 909669.36,
+        "mcse": 1045.1031058815356,
+        "interval": [
+          907620.9579124722,
+          911717.7620875278
+        ]
+      },
+      "normalized": {
+        "mean": 1.3864205764728834,
+        "mcse": 0.0015928341815644744,
+        "interval": [
+          1.383298621477017,
+          1.3895425314687497
+        ]
+      },
+      "tests": {
+        "mean": 634.72,
+        "mcse": 2.034752609487989,
+        "interval": [
+          630.7318848854036,
+          638.7081151145965
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 836389.71,
+        "mcse": 17.567332486950622,
+        "interval": [
+          836355.2780283255,
+          836424.1419716744
+        ]
+      },
+      "normalized": {
+        "mean": 1.2747355851297308,
+        "mcse": 2.6774246011374783e-05,
+        "interval": [
+          1.2746831076075484,
+          1.2747880626519132
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 1051599.16,
+        "mcse": 1174.6239963804278,
+        "interval": [
+          1049296.8969670944,
+          1053901.4230329054
+        ]
+      },
+      "normalized": {
+        "mean": 1.6027347712641435,
+        "mcse": 0.0017902360459855805,
+        "interval": [
+          1.5992259086140117,
+          1.6062436339142754
+        ]
+      },
+      "tests": {
+        "mean": 428.8,
+        "mcse": 46.83184619659808,
+        "interval": [
+          337.0095814546678,
+          520.5904185453322
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "method": "raw",
+      "cost": {
+        "mean": 1049600.0,
+        "mcse": 0.0,
+        "interval": [
+          1049600.0,
+          1049600.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5996878657822864,
+        "mcse": 0.0,
+        "interval": [
+          1.5996878657822864,
+          1.5996878657822864
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "completed_4",
+      "cost": {
+        "mean": 14291648.4,
+        "mcse": 52871.91965910628,
+        "interval": [
+          14188019.437468152,
+          14395277.362531848
+        ]
+      },
+      "normalized": {
+        "mean": 1.36255861472469,
+        "mcse": 0.005040782392082006,
+        "interval": [
+          1.3526786812362093,
+          1.3724385482131707
+        ]
+      },
+      "tests": {
+        "mean": 1696.96,
+        "mcse": 34.63038287662754,
+        "interval": [
+          1629.08444956181,
+          1764.83555043819
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 14393176.32,
+        "mcse": 7655.392779885248,
+        "interval": [
+          14378171.750151426,
+          14408180.889848575
+        ]
+      },
+      "normalized": {
+        "mean": 1.372238235868398,
+        "mcse": 0.0007298613210589366,
+        "interval": [
+          1.3708077076791225,
+          1.3736687640576735
+        ]
+      },
+      "tests": {
+        "mean": 2376,
+        "mcse": 3.055876934430416,
+        "interval": [
+          2370.0104812085165,
+          2381.9895187914835
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 14268967.65,
+        "mcse": 53327.42014053678,
+        "interval": [
+          14164445.906524548,
+          14373489.393475452
+        ]
+      },
+      "normalized": {
+        "mean": 1.3603962433567436,
+        "mcse": 0.005084209580298053,
+        "interval": [
+          1.3504311925793595,
+          1.3703612941341277
+        ]
+      },
+      "tests": {
+        "mean": 1696.96,
+        "mcse": 34.63038287662754,
+        "interval": [
+          1629.08444956181,
+          1764.83555043819
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 14113032.45,
+        "mcse": 7137.1477563119915,
+        "interval": [
+          14099043.640397627,
+          14127021.259602372
+        ]
+      },
+      "normalized": {
+        "mean": 1.3455294593335083,
+        "mcse": 0.0006804520995580809,
+        "interval": [
+          1.3441957732183745,
+          1.3468631454486422
+        ]
+      },
+      "tests": {
+        "mean": 2376,
+        "mcse": 3.055876934430416,
+        "interval": [
+          2370.0104812085165,
+          2381.9895187914835
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 13372730.45,
+        "mcse": 164.12181813174226,
+        "interval": [
+          13372408.77123646,
+          13373052.128763538
+        ]
+      },
+      "normalized": {
+        "mean": 1.2749494366960974,
+        "mcse": 1.5647292103805595e-05,
+        "interval": [
+          1.2749187680035738,
+          1.274980105388621
+        ]
+      },
+      "tests": {
+        "mean": 2048,
+        "mcse": 0.0,
+        "interval": [
+          2048.0,
+          2048.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 16783684.62,
+        "mcse": 21111.191743534488,
+        "interval": [
+          16742306.684182674,
+          16825062.55581733
+        ]
+      },
+      "normalized": {
+        "mean": 1.6001481022863175,
+        "mcse": 0.00201273046832426,
+        "interval": [
+          1.596203150568402,
+          1.604093054004233
+        ]
+      },
+      "tests": {
+        "mean": 1878.4,
+        "mcse": 201.6,
+        "interval": [
+          1483.2640000000001,
+          2273.536
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "method": "raw",
+      "cost": {
+        "mean": 16781312.0,
+        "mcse": 0.0,
+        "interval": [
+          16781312.0,
+          16781312.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.59992189788148,
+        "mcse": 0.0,
+        "interval": [
+          1.59992189788148,
+          1.59992189788148
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "completed_4",
+      "cost": {
+        "mean": 67175.63,
+        "mcse": 125.22772924846666,
+        "interval": [
+          66930.183650673,
+          67421.076349327
+        ]
+      },
+      "normalized": {
+        "mean": 1.6323782562208398,
+        "mcse": 0.003043053296278835,
+        "interval": [
+          1.6264138717601333,
+          1.6383426406815462
+        ]
+      },
+      "tests": {
+        "mean": 118,
+        "mcse": 2.2787556412935706,
+        "interval": [
+          113.5336389430646,
+          122.4663610569354
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 67126.13,
+        "mcse": 138.44437139409848,
+        "interval": [
+          66854.77903206757,
+          67397.48096793244
+        ]
+      },
+      "normalized": {
+        "mean": 1.6311753985225506,
+        "mcse": 0.0033642197558830305,
+        "interval": [
+          1.6245815278010198,
+          1.6377692692440813
+        ]
+      },
+      "tests": {
+        "mean": 182.38,
+        "mcse": 1.7650238216265215,
+        "interval": [
+          178.92055330961202,
+          185.83944669038797
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 67389.07,
+        "mcse": 136.29987012822022,
+        "interval": [
+          67121.9222545487,
+          67656.21774545131
+        ]
+      },
+      "normalized": {
+        "mean": 1.637564881415241,
+        "mcse": 0.0033121080416072166,
+        "interval": [
+          1.631073149653691,
+          1.644056613176791
+        ]
+      },
+      "tests": {
+        "mean": 118,
+        "mcse": 2.2787556412935706,
+        "interval": [
+          113.5336389430646,
+          122.4663610569354
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 67579.22,
+        "mcse": 151.36675480635125,
+        "interval": [
+          67282.54116057955,
+          67875.89883942045
+        ]
+      },
+      "normalized": {
+        "mean": 1.6421855559875582,
+        "mcse": 0.0036782356825027034,
+        "interval": [
+          1.634976214049853,
+          1.6493948979252635
+        ]
+      },
+      "tests": {
+        "mean": 182.38,
+        "mcse": 1.7650238216265215,
+        "interval": [
+          178.92055330961202,
+          185.83944669038797
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 62238.57,
+        "mcse": 2.629370051682887,
+        "interval": [
+          62233.4164346987,
+          62243.7235653013
+        ]
+      },
+      "normalized": {
+        "mean": 1.5124069304043546,
+        "mcse": 6.389410117814207e-05,
+        "interval": [
+          1.5122816979660454,
+          1.5125321628426638
+        ]
+      },
+      "tests": {
+        "mean": 128,
+        "mcse": 0.0,
+        "interval": [
+          128.0,
+          128.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 66342.4,
+        "mcse": 122.55352407265268,
+        "interval": [
+          66102.1950928176,
+          66582.6049071824
+        ]
+      },
+      "normalized": {
+        "mean": 1.6121306376360809,
+        "mcse": 0.0029780696946115058,
+        "interval": [
+          1.6062936210346423,
+          1.6179676542375194
+        ]
+      },
+      "tests": {
+        "mean": 136.96,
+        "mcse": 9.366369239319615,
+        "interval": [
+          118.60191629093356,
+          155.31808370906646
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "method": "raw",
+      "cost": {
+        "mean": 65792.0,
+        "mcse": 0.0,
+        "interval": [
+          65792.0,
+          65792.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.598755832037325,
+        "mcse": 0.0,
+        "interval": [
+          1.598755832037325,
+          1.598755832037325
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "completed_4",
+      "cost": {
+        "mean": 1051819.86,
+        "mcse": 1519.5566596287952,
+        "interval": [
+          1048841.5289471278,
+          1054798.1910528725
+        ]
+      },
+      "normalized": {
+        "mean": 1.60307113855833,
+        "mcse": 0.002315945455198978,
+        "interval": [
+          1.5985318854661401,
+          1.60761039165052
+        ]
+      },
+      "tests": {
+        "mean": 357.4,
+        "mcse": 11.564679769964155,
+        "interval": [
+          334.7332276508702,
+          380.06677234912974
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 1050044.78,
+        "mcse": 1377.9127359139761,
+        "interval": [
+          1047344.0710376087,
+          1052745.4889623914
+        ]
+      },
+      "normalized": {
+        "mean": 1.600365751804526,
+        "mcse": 0.002100066962412787,
+        "interval": [
+          1.5962496205581969,
+          1.6044818830508552
+        ]
+      },
+      "tests": {
+        "mean": 557.44,
+        "mcse": 8.273998703496064,
+        "interval": [
+          541.2229625411478,
+          573.6570374588523
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 1051910.45,
+        "mcse": 1565.8677278384207,
+        "interval": [
+          1048841.3492534366,
+          1054979.5507465634
+        ]
+      },
+      "normalized": {
+        "mean": 1.6032092061305112,
+        "mcse": 0.002386527823592989,
+        "interval": [
+          1.5985316115962689,
+          1.6078868006647535
+        ]
+      },
+      "tests": {
+        "mean": 357.4,
+        "mcse": 11.564679769964155,
+        "interval": [
+          334.7332276508702,
+          380.06677234912974
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 1050032.84,
+        "mcse": 1535.7517988992304,
+        "interval": [
+          1047022.7664741576,
+          1053042.9135258426
+        ]
+      },
+      "normalized": {
+        "mean": 1.6003475541357783,
+        "mcse": 0.0023406283513266175,
+        "interval": [
+          1.5957599225671781,
+          1.6049351857043785
+        ]
+      },
+      "tests": {
+        "mean": 557.44,
+        "mcse": 8.273998703496064,
+        "interval": [
+          541.2229625411478,
+          573.6570374588523
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 993126.44,
+        "mcse": 21.1905225623307,
+        "interval": [
+          993084.9065757778,
+          993167.9734242221
+        ]
+      },
+      "normalized": {
+        "mean": 1.513616916211471,
+        "mcse": 3.229632413542874e-05,
+        "interval": [
+          1.5135536154161655,
+          1.5136802170067765
+        ]
+      },
+      "tests": {
+        "mean": 512,
+        "mcse": 0.0,
+        "interval": [
+          512.0,
+          512.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 1051745.43,
+        "mcse": 632.5475026287102,
+        "interval": [
+          1050505.6368948477,
+          1052985.2231051521
+        ]
+      },
+      "normalized": {
+        "mean": 1.6029577003267654,
+        "mcse": 0.0009640611323228252,
+        "interval": [
+          1.6010681405074128,
+          1.6048472601461181
+        ]
+      },
+      "tests": {
+        "mean": 534.4,
+        "mcse": 48.232165804386376,
+        "interval": [
+          439.8649550234027,
+          628.9350449765973
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "method": "raw",
+      "cost": {
+        "mean": 1049600.0,
+        "mcse": 0.0,
+        "interval": [
+          1049600.0,
+          1049600.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.5996878657822864,
+        "mcse": 0.0,
+        "interval": [
+          1.5996878657822864,
+          1.5996878657822864
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "completed_4",
+      "cost": {
+        "mean": 16663074.67,
+        "mcse": 21196.621477171208,
+        "interval": [
+          16621529.291904744,
+          16704620.048095256
+        ]
+      },
+      "normalized": {
+        "mean": 1.5886492099406302,
+        "mcse": 0.0020208752964268285,
+        "interval": [
+          1.5846882943596337,
+          1.5926101255216267
+        ]
+      },
+      "tests": {
+        "mean": 1339.12,
+        "mcse": 47.49327071950682,
+        "interval": [
+          1246.0331893897664,
+          1432.2068106102333
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "completed_theory",
+      "cost": {
+        "mean": 16473724.58,
+        "mcse": 15672.45474821299,
+        "interval": [
+          16443006.568693502,
+          16504442.591306498
+        ]
+      },
+      "normalized": {
+        "mean": 1.5705966670073466,
+        "mcse": 0.0014942040017623488,
+        "interval": [
+          1.5676680271638923,
+          1.5735253068508008
+        ]
+      },
+      "tests": {
+        "mean": 2363.1,
+        "mcse": 29.441276940356847,
+        "interval": [
+          2305.3950971969007,
+          2420.804902803099
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "deferred_4",
+      "cost": {
+        "mean": 16662033.09,
+        "mcse": 21377.115154385487,
+        "interval": [
+          16620133.944297405,
+          16703932.235702595
+        ]
+      },
+      "normalized": {
+        "mean": 1.5885499062240676,
+        "mcse": 0.0020380834733920317,
+        "interval": [
+          1.5845552626162192,
+          1.592544549831916
+        ]
+      },
+      "tests": {
+        "mean": 1339.12,
+        "mcse": 47.49327071950682,
+        "interval": [
+          1246.0331893897664,
+          1432.2068106102333
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "deferred_theory",
+      "cost": {
+        "mean": 16441540.27,
+        "mcse": 17196.160673835737,
+        "interval": [
+          16407835.795079282,
+          16475244.744920718
+        ]
+      },
+      "normalized": {
+        "mean": 1.5675282309793883,
+        "mcse": 0.0016394733630813933,
+        "interval": [
+          1.5643148631877488,
+          1.5707415987710278
+        ]
+      },
+      "tests": {
+        "mean": 2363.1,
+        "mcse": 29.441276940356847,
+        "interval": [
+          2305.3950971969007,
+          2420.804902803099
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "known_proportions",
+      "cost": {
+        "mean": 15879530.48,
+        "mcse": 178.64025612126375,
+        "interval": [
+          15879180.345098002,
+          15879880.614901999
+        ]
+      },
+      "normalized": {
+        "mean": 1.513946498523382,
+        "mcse": 1.7031472724633984e-05,
+        "interval": [
+          1.5139131168368416,
+          1.5139798802099222
+        ]
+      },
+      "tests": {
+        "mean": 2048,
+        "mcse": 0.0,
+        "interval": [
+          2048.0,
+          2048.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "pooled_deferred_4",
+      "cost": {
+        "mean": 16781023.83,
+        "mcse": 5953.704865583762,
+        "interval": [
+          16769354.568463454,
+          16792693.09153654
+        ]
+      },
+      "normalized": {
+        "mean": 1.5998944238977229,
+        "mcse": 0.0005676232459041915,
+        "interval": [
+          1.5987818823357507,
+          1.601006965459695
+        ]
+      },
+      "tests": {
+        "mean": 1838.08,
+        "mcse": 201.15150111296708,
+        "interval": [
+          1443.8230578185844,
+          2232.3369421814155
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "method": "raw",
+      "cost": {
+        "mean": 16781312.0,
+        "mcse": 0.0,
+        "interval": [
+          16781312.0,
+          16781312.0
+        ]
+      },
+      "normalized": {
+        "mean": 1.59992189788148,
+        "mcse": 0.0,
+        "interval": [
+          1.59992189788148,
+          1.59992189788148
+        ]
+      },
+      "tests": {
+        "mean": 0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "1",
+      "difference": {
+        "mean": -0.012100423811379579,
+        "mcse": 5.214071656614338e-06,
+        "interval": [
+          -0.012110643391826542,
+          -0.012090204230932615
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "2",
+      "difference": {
+        "mean": -0.023411438035853466,
+        "mcse": 2.0856286626454303e-05,
+        "interval": [
+          -0.023452316357641317,
+          -0.023370559714065615
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.04366523772408418,
+        "mcse": 8.342514650581807e-05,
+        "interval": [
+          -0.04382875101123558,
+          -0.04350172443693277
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "8",
+      "difference": {
+        "mean": -0.07469992205767732,
+        "mcse": 0.0003337005860232703,
+        "interval": [
+          -0.07535397520628294,
+          -0.07404586890907171
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "11",
+      "difference": {
+        "mean": -0.08968713464536243,
+        "mcse": 0.0006309026704502433,
+        "interval": [
+          -0.09092370387944491,
+          -0.08845056541127995
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "16",
+      "difference": {
+        "mean": -0.09887763055339048,
+        "mcse": 0.0013348023440930739,
+        "interval": [
+          -0.1014938431478129,
+          -0.09626141795896806
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "homogeneous",
+      "m": 32,
+      "pilot": "32",
+      "difference": {
+        "mean": 0.0043335931410756,
+        "mcse": 0.005339209376372297,
+        "interval": [
+          -0.006131257236614102,
+          0.014798443518765303
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "1",
+      "difference": {
+        "mean": -0.002964122174590822,
+        "mcse": 0.0001399182082818447,
+        "interval": [
+          -0.0032383618628232377,
+          -0.002689882486358406
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "2",
+      "difference": {
+        "mean": -0.005260497856586115,
+        "mcse": 0.0002117254650620856,
+        "interval": [
+          -0.005675479768107803,
+          -0.004845515945064427
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.014427915530007796,
+        "mcse": 0.000325519242681834,
+        "interval": [
+          -0.01506593324566419,
+          -0.013789897814351401
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "8",
+      "difference": {
+        "mean": -0.032893669621979725,
+        "mcse": 0.00046387824049431677,
+        "interval": [
+          -0.03380287097334859,
+          -0.03198446827061086
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "11",
+      "difference": {
+        "mean": -0.04363320830085735,
+        "mcse": 0.0006255894742129057,
+        "interval": [
+          -0.04485936367031465,
+          -0.042407052931400055
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "16",
+      "difference": {
+        "mean": -0.049690422837100554,
+        "mcse": 0.0009033331352433073,
+        "interval": [
+          -0.05146095578217744,
+          -0.04791988989202367
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "mixed",
+      "m": 32,
+      "pilot": "32",
+      "difference": {
+        "mean": 0.0008524332618862141,
+        "mcse": 0.0028931875659129187,
+        "interval": [
+          -0.004818214367303107,
+          0.006523080891075534
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "1",
+      "difference": {
+        "mean": 0.00021836028838659205,
+        "mcse": 4.534402817614351e-05,
+        "interval": [
+          0.00012948599316135078,
+          0.0003072345836118333
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "2",
+      "difference": {
+        "mean": 0.00037619349181605255,
+        "mcse": 6.622328445760728e-05,
+        "interval": [
+          0.0002463958542791423,
+          0.0005059911293529628
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "4",
+      "difference": {
+        "mean": 0.0012459202065471463,
+        "mcse": 0.00014922830616948926,
+        "interval": [
+          0.0009534327264549473,
+          0.0015384076866393453
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "8",
+      "difference": {
+        "mean": 0.003025075506625099,
+        "mcse": 0.0003098060325812435,
+        "interval": [
+          0.0024178556827658616,
+          0.0036322953304843363
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "11",
+      "difference": {
+        "mean": 0.0035649478760717045,
+        "mcse": 0.00047500099422774223,
+        "interval": [
+          0.0026339459273853295,
+          0.0044959498247580795
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "16",
+      "difference": {
+        "mean": 0.005149856293842543,
+        "mcse": 0.0005804926837610758,
+        "interval": [
+          0.004012090633670834,
+          0.0062876219540142515
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "near_threshold",
+      "m": 32,
+      "pilot": "32",
+      "difference": {
+        "mean": -0.0013191738113795637,
+        "mcse": 0.0007614813978674758,
+        "interval": [
+          -0.002811677351199816,
+          0.0001733297284406889
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "1",
+      "difference": {
+        "mean": 0.00037290530007795254,
+        "mcse": 9.858247782598621e-06,
+        "interval": [
+          0.00035358313442405927,
+          0.0003922274657318458
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "2",
+      "difference": {
+        "mean": 0.0006725569953234567,
+        "mcse": 2.5455834657525914e-05,
+        "interval": [
+          0.000622663559394706,
+          0.0007224504312522075
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "4",
+      "difference": {
+        "mean": 0.0021837855611847056,
+        "mcse": 7.708100684369383e-05,
+        "interval": [
+          0.002032706787771066,
+          0.0023348643345983454
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "8",
+      "difference": {
+        "mean": 0.006022079598597032,
+        "mcse": 0.00017057862818702915,
+        "interval": [
+          0.005687745487350454,
+          0.006356413709843609
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "11",
+      "difference": {
+        "mean": 0.009539287802026484,
+        "mcse": 0.0002557233811154829,
+        "interval": [
+          0.009038069975040138,
+          0.01004050562901283
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "16",
+      "difference": {
+        "mean": 0.013428305241621198,
+        "mcse": 0.00037366846433434925,
+        "interval": [
+          0.012695915051525874,
+          0.014160695431716523
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "balanced",
+      "m": 32,
+      "pilot": "32",
+      "difference": {
+        "mean": -0.0007282735775526073,
+        "mcse": 5.8399050247443916e-05,
+        "interval": [
+          -0.0008427357160375973,
+          -0.0006138114390676172
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "1",
+      "difference": {
+        "mean": 0.00045687134502925275,
+        "mcse": 0.0,
+        "interval": [
+          0.00045687134502925275,
+          0.00045687134502925275
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "2",
+      "difference": {
+        "mean": 0.0018884015594542447,
+        "mcse": 0.0,
+        "interval": [
+          0.0018884015594542447,
+          0.0018884015594542447
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "4",
+      "difference": {
+        "mean": 0.007675438596491224,
+        "mcse": 0.0,
+        "interval": [
+          0.007675438596491224,
+          0.007675438596491224
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "8",
+      "difference": {
+        "mean": 0.03094541910331383,
+        "mcse": 0.0,
+        "interval": [
+          0.03094541910331383,
+          0.03094541910331383
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "11",
+      "difference": {
+        "mean": 0.05863182261208566,
+        "mcse": 0.0,
+        "interval": [
+          0.05863182261208566,
+          0.05863182261208566
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "16",
+      "difference": {
+        "mean": 0.1242690058479532,
+        "mcse": 0.0,
+        "interval": [
+          0.1242690058479532,
+          0.1242690058479532
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_long",
+      "m": 32,
+      "pilot": "32",
+      "difference": {
+        "mean": 0.4980506822612085,
+        "mcse": 0.0,
+        "interval": [
+          0.4980506822612085,
+          0.4980506822612085
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "1",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "2",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "4",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "8",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "11",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "16",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "pilot",
+      "family": "all_short",
+      "m": 32,
+      "pilot": "32",
+      "difference": {
+        "mean": 0.0,
+        "mcse": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.07505832037325039,
+        "mcse": 0.0003787915434337868,
+        "interval": [
+          -0.07580075179838061,
+          -0.07431588894812016
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 16,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.09871816679626749,
+        "mcse": 0.0011600491017659726,
+        "interval": [
+          -0.1009918630357288,
+          -0.09644447055680619
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.023407627779945362,
+        "mcse": 2.3669266646986344e-05,
+        "interval": [
+          -0.023454019542573454,
+          -0.02336123601731727
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 64,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.07458056964494732,
+        "mcse": 0.0003787082663517532,
+        "interval": [
+          -0.07532283784699675,
+          -0.07383830144289788
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.006152341843210003,
+        "mcse": 1.2338266830218472e-06,
+        "interval": [
+          -0.006154760143508726,
+          -0.00614992354291128
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "homogeneous",
+      "m": 256,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.05383121590659474,
+        "mcse": 0.000129628915884982,
+        "interval": [
+          -0.054085288581729306,
+          -0.05357714323146017
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.023646724339035773,
+        "mcse": 0.0006929854737443215,
+        "interval": [
+          -0.025004975867574643,
+          -0.022288472810496902
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 16,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.04454242807153965,
+        "mcse": 0.0010479157848447692,
+        "interval": [
+          -0.0465963430098354,
+          -0.0424885131332439
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.007614474614709306,
+        "mcse": 0.00019700777630773285,
+        "interval": [
+          -0.008000609856272461,
+          -0.007228339373146149
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 64,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.0364631596273898,
+        "mcse": 0.00034758585948410615,
+        "interval": [
+          -0.03714442791197865,
+          -0.03578189134280095
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "pilot": "4",
+      "difference": {
+        "mean": -0.0021623713679464005,
+        "mcse": 5.068302814444117e-05,
+        "interval": [
+          -0.0022617101031095054,
+          -0.0020630326327832956
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "mixed",
+      "m": 256,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.026708776534889705,
+        "mcse": 0.0001429181128377386,
+        "interval": [
+          -0.026988896036051674,
+          -0.026428657033727737
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "pilot": "4",
+      "difference": {
+        "mean": 0.005186625194401253,
+        "mcse": 0.000367864356360803,
+        "interval": [
+          0.00446561105593408,
+          0.0059076393328684265
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 16,
+      "pilot": "theory",
+      "difference": {
+        "mean": 0.011010157465007765,
+        "mcse": 0.0006369896512428261,
+        "interval": [
+          0.009761657748571826,
+          0.012258657181443703
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "pilot": "4",
+      "difference": {
+        "mean": 0.00013806757218102873,
+        "mcse": 7.462384748369979e-05,
+        "interval": [
+          -8.195168887022841e-06,
+          0.0002843303132490803
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 64,
+      "pilot": "theory",
+      "difference": {
+        "mean": -1.8197668747548246e-05,
+        "mcse": 0.00030574910504139655,
+        "interval": [
+          -0.0006174659146286855,
+          0.0005810705771335889
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "pilot": "4",
+      "difference": {
+        "mean": -9.930371656253989e-05,
+        "mcse": 1.7524023838666145e-05,
+        "interval": [
+          -0.00013365080328632553,
+          -6.495662983875425e-05
+        ]
+      }
+    },
+    {
+      "study": "scaling",
+      "family": "near_threshold",
+      "m": 256,
+      "pilot": "theory",
+      "difference": {
+        "mean": -0.00306843602795811,
+        "mcse": 0.0001637385195652844,
+        "interval": [
+          -0.0033893635263060676,
+          -0.0027475085296101527
+        ]
+      }
+    }
+  ]
+}

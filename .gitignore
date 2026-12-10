@@ -1,4 +1,4 @@
-# Curated research artifacts. The surrounding course workspace stays local.
+# Track the research artifact only. Course files and manuscripts stay local.
 /*
 !/.gitignore
 !/.gitattributes
@@ -9,23 +9,27 @@
 !/artifact-manifest.json
 !/.github/
 !/docs/
-!/exploratory/
-/exploratory/*
-!/exploratory/adaptive-testing/
 /docs/*
 !/docs/contribution.md
 !/docs/reproduction.md
 !/docs/future-work.md
+!/docs/presentation.md
 !/scripts/
 !/tests/
-!/project/
-/project/*
-!/project/cost-of-knowing-research-paper/
-/project/cost-of-knowing-research-paper/*
-!/project/cost-of-knowing-research-paper/main.tex
-!/project/cost-of-knowing-research-paper/main.pdf
-!/project/cost-of-knowing-research-paper/figures/
-!/project/cost-of-knowing-research-paper/experiments/
+!/experiments/
+!/figures/
+!/exploratory/
+/exploratory/*
+!/exploratory/adaptive-testing/
+
+# Manuscripts, recordings and generated runs are kept outside Git.
+*.tex
+*.pdf
+!/figures/*.tex
+!/figures/*.pdf
+*.mp4
+*.mov
+*.wav
 **/__pycache__/
 *.py[cod]
 *.log

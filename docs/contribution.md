@@ -16,11 +16,11 @@ Rozhoň's [Test or Run? Scheduling Jobs of Unknown Length](https://arxiv.org/abs
 
 The stop-loss priority also comes from prior scheduling work. Levi, Magnanti and Shaposhnik derive it for heterogeneous jobs with mandatory testing in [Scheduling with Testing of Heterogeneous Jobs](https://doi.org/10.1287/mnsc.2023.4833). Their optional-testing model executes an untested job for its realized duration, while this paper charges the public cap. The manuscript derives the value formula for that capped model.
 
-The paper's contribution centers on the necessary and sufficient class-count boundary and its completion-cost lower bound. It adapts established scheduling methods to prove the upper guarantee. These are theorem-level extensions, rather than a new scheduling principle. Section 3 of the [manuscript](../project/cost-of-knowing-research-paper/main.pdf) gives the detailed comparison. The novelty of the complete result remains subject to external review.
+The paper's contribution centers on the necessary and sufficient class-count boundary and its completion-cost lower bound. It adapts established scheduling methods to prove the upper guarantee. The extensions use established scheduling principles. The novelty of the complete result remains subject to external review.
 
 ## What the experiments establish
 
-The synthetic study compares two ways to use a paid pilot sample. Completed pilots finish sampled jobs immediately. Deferred pilots keep those jobs for later scheduling. Paired runs use the same sampled labels, isolating the cost of the different execution orders.
+The synthetic study compares two ways to use a paid pilot sample. Completed pilots finish sampled jobs immediately. Deferred pilots keep sampled jobs with positive durations for later scheduling, completing zero-duration samples immediately. Paired runs use the same sampled labels, isolating the cost of the different execution orders.
 
 The known-proportions control receives the initial class laws and keeps them fixed. The theorem's informed benchmark can update its decisions as the finite population is depleted. The experimental control therefore differs from that benchmark.
 

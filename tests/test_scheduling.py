@@ -3,7 +3,7 @@ from pathlib import Path
 import importlib.util
 import unittest
 
-SOURCE = Path(__file__).resolve().parents[1] / 'project/cost-of-knowing-research-paper/experiments/study.py'
+SOURCE = Path(__file__).resolve().parents[1] / 'experiments/study.py'
 spec = importlib.util.spec_from_file_location('study', SOURCE)
 study = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(study)

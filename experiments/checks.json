@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exhaustive_trace_cases": 96,
+  "worked_decision_cost": 5,
+  "limits": "Accounting checks, not a proof of scheduling optimality"
+}
