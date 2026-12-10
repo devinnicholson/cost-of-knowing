@@ -4,7 +4,7 @@
 
 Devin Nicholson
 
-[Presentation](docs/presentation.md) · [Experiments](experiments) · [Reproduction](docs/reproduction.md) · [Research context](docs/contribution.md)
+[Project page](https://www.devinnicholson.com/writeups/cost-of-knowing/index.html) · [Presentation](docs/presentation.md) · [Experiments](experiments) · [Reproduction](docs/reproduction.md) · [Research context](docs/contribution.md)
 
 Testing a job reveals its duration and delays every unfinished job. When jobs share a type, a few tests can help order the remaining workload. This repository studies that tradeoff through a scheduling simulator, a frozen experimental protocol and 17,100 recorded schedules.
 
