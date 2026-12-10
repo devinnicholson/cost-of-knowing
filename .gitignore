@@ -17,7 +17,17 @@
 !/scripts/
 !/tests/
 !/experiments/
+/experiments/*
+!/experiments/README.md
+!/experiments/checks.json
+!/experiments/figures.py
+!/experiments/manifest.json
+!/experiments/protocol.json
+!/experiments/rows.csv
+!/experiments/study.py
+!/experiments/summary.json
 !/figures/
+/figures/*
 !/exploratory/
 /exploratory/*
 !/exploratory/adaptive-testing/
@@ -25,8 +35,10 @@
 # Manuscripts, recordings and generated runs are kept outside Git.
 *.tex
 *.pdf
-!/figures/*.tex
-!/figures/*.pdf
+!/figures/paired-table.tex
+!/figures/results-table.tex
+!/figures/pilot-cost.pdf
+!/figures/scaling.pdf
 *.mp4
 *.mov
 *.wav
