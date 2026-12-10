@@ -6,11 +6,21 @@ Devin Nicholson
 
 [Paper](project/cost-of-knowing-research-paper/main.pdf) · [Source](project/cost-of-knowing-research-paper/main.tex) · [Experiments](project/cost-of-knowing-research-paper/experiments) · [Reproduction guide](docs/reproduction.md)
 
-Testing a job reveals its duration but delays the jobs waiting behind it. This project studies when a scheduler can learn from repeated job types while paying for every test. The workload is finite, its class labels are public, and the durations within each class are fixed but assigned randomly to job labels.
+Testing a job reveals its duration, but every unfinished job waits while the test runs. When jobs share a type, testing a few can help schedule the rest. This paper asks how much repetition is needed for that information to repay its cost.
 
-The theory compares a learner with a benchmark that knows each class's multiset of durations but not their label assignments. The draft characterizes the learning boundary in terms of the number of classes relative to the number of jobs, uniformly over admissible caps and hidden duration multisets. Its upper method builds on prior scheduling work. The lower obstruction and cap reduction are discussed in the [contribution notes](docs/contribution.md).
+## Main result
 
-This repository contains an unpublished research draft and the code behind its finite-workload illustrations. The experiments cover 17,100 synthetic schedules. They measure testing and completion costs, not CPU throughput or production scheduler performance.
+Consider $n$ jobs in $K$ known classes on one machine. Each class has a known execution cap and a fixed, unknown multiset of durations, assigned uniformly at random to its job labels. A job can run for its cap or take a unit-time test followed by execution for its revealed duration. The objective is total completion time, including time spent testing.
+
+The informed benchmark knows each class's multiset but not which duration belongs to which job. It pays for tests and execution under the same rules as the learner.
+
+**The learner can approach this benchmark uniformly over all permitted caps and duration multisets if and only if $K=o(n)$.** The number of classes must grow more slowly than the number of jobs. Individual classes can stay small, and caps can grow without a fixed bound.
+
+The manuscript gives a randomized learner with expected cost at most $1+C(K/n)^{1/9}$ times the benchmark, for an absolute constant $C$. For a contrasting family with two jobs per class, the ratio of optimal learner expected cost to benchmark expected cost tends to $13/10$. This is a worst-case learning boundary, so particular workloads can still be easy when $K$ is large.
+
+The contribution is the class-count characterization, the lower-bound construction and the analysis that makes the guarantee uniform over execution caps. The scheduling priorities and the sample-then-schedule approach build on prior work. The [contribution notes](docs/contribution.md) identify those dependencies and the limits of the result.
+
+This repository contains the unpublished manuscript and 17,100 synthetic schedules illustrating the cost of sampling.
 
 ## Reproduce the scheduling study
 
@@ -26,7 +36,7 @@ The last command reruns the frozen protocol in a new directory and compares its 
 
 ## Bounded workload results
 
-Mean total completion cost divided by the realized clairvoyant lower bound, with lower values better. Each setting has 16 classes of 32 jobs and 100 seeded permutations. The learned policies sample four jobs per class. These finite examples illustrate sampling costs, rather than estimate the asymptotic theorem's rate.
+Mean total completion cost divided by the realized clairvoyant lower bound, with lower values better. This lower bound uses every job's duration before scheduling and is different from the informed benchmark in the theorem. Each setting has 16 classes of 32 jobs and 100 seeded permutations. The learned policies sample four jobs per class. These finite examples illustrate sampling costs, rather than estimate the asymptotic theorem's rate.
 
 | Workload | Run without testing | Complete sampled jobs | Defer sampled jobs |
 | --- | --- | --- | --- |
@@ -49,4 +59,4 @@ The [saved summary](project/cost-of-knowing-research-paper/experiments/summary.j
 | `tests/` | Scheduling accounting and empirical-priority checks |
 | `docs/` | Experimental scope, contribution and reproduction details |
 
-Citation metadata is in [CITATION.cff](CITATION.cff). There is no publication DOI or selected reuse license for this draft.
+Citation metadata for the unpublished draft is in [CITATION.cff](CITATION.cff).
