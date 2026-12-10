@@ -16,4 +16,4 @@ jobs:
       - name: Check scheduling properties
         run: python -m unittest discover -s tests -v
       - name: Reproduce recorded schedules
-        run: python scripts/reproduce.py scheduling --output runs/ci
+        run: python scripts/reproduce.py --output runs/ci

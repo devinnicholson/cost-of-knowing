@@ -8,7 +8,6 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEDULING = ROOT / 'project/cost-of-knowing-research-paper/experiments'
-RL = ROOT / 'research/cost_of_knowing/rl-computation-pilot-20261209'
 
 
 def digest(path):
@@ -42,14 +41,6 @@ def verify():
     checks = load_study().check()
     if checks != json.loads((SCHEDULING / 'checks.json').read_text()):
         raise ValueError('Accounting checks differ from archive')
-    frozen = json.loads((RL / 'frozen.json').read_text())
-    for name, expected in frozen['files'].items():
-        if digest(RL / name) != expected:
-            raise ValueError(f'Frozen RL source mismatch in {name}')
-    diagnostics = json.loads((RL / 'diagnostics.json').read_text())
-    for name, expected in diagnostics['data_sha256'].items():
-        if digest(RL / 'data' / name) != expected:
-            raise ValueError(f'Frozen RL data mismatch in {name}')
     print(f"Verified {len(manifest['sha256'])} artifact hashes, {rows} schedules and {checks['exhaustive_trace_cases']} accounting cases.")
 
 

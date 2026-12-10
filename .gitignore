@@ -9,6 +9,9 @@
 !/artifact-manifest.json
 !/.github/
 !/docs/
+/docs/*
+!/docs/contribution.md
+!/docs/reproduction.md
 !/scripts/
 !/tests/
 !/project/
@@ -17,15 +20,8 @@
 /project/cost-of-knowing-research-paper/*
 !/project/cost-of-knowing-research-paper/main.tex
 !/project/cost-of-knowing-research-paper/main.pdf
-!/project/cost-of-knowing-research-paper/README.md
-!/project/cost-of-knowing-research-paper/verification.json
 !/project/cost-of-knowing-research-paper/figures/
 !/project/cost-of-knowing-research-paper/experiments/
-!/research/
-/research/*
-!/research/cost_of_knowing/
-/research/cost_of_knowing/*
-!/research/cost_of_knowing/rl-computation-pilot-20261209/
 **/__pycache__/
 *.py[cod]
 *.log
@@ -40,6 +36,3 @@
 **/.venv/
 **/.pytest_cache/
 **/.ipynb_checkpoints/
-!/research/cost_of_knowing/rl-computation-pilot-20261209/generation.log
-!/research/cost_of_knowing/rl-computation-pilot-20261209/analysis.log
-!/research/cost_of_knowing/rl-computation-pilot-20261209/diagnostics.log

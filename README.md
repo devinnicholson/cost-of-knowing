@@ -19,7 +19,7 @@ The simulator uses only the Python standard library. The recorded run used CPyth
 ```sh
 python3 scripts/verify.py
 python3 -m unittest discover -s tests -v
-python3 scripts/reproduce.py scheduling --output runs/scheduling
+python3 scripts/reproduce.py --output runs/scheduling
 ```
 
 The last command reruns the frozen protocol in a new directory and compares its rows, summaries and accounting checks with the archived run. It leaves the paper and original results untouched. Figure regeneration needs ReportLab and is described in the [reproduction guide](docs/reproduction.md).
@@ -45,15 +45,8 @@ The [saved summary](project/cost-of-knowing-research-paper/experiments/summary.j
 | --- | --- |
 | `project/cost-of-knowing-research-paper/` | Theory manuscript, PDF and figures |
 | `project/cost-of-knowing-research-paper/experiments/` | Scheduler, workload generator, frozen protocol and per-run results |
-| `research/cost_of_knowing/rl-computation-pilot-20261209/` | Separate learned-stopping pilot, including its negative result |
 | `scripts/` | Artifact verification and isolated reproduction commands |
 | `tests/` | Scheduling accounting and empirical-priority checks |
-| `docs/` | Experimental scope, contribution, provenance and reproduction details |
-
-The learned-stopping pilot is supplementary work and does not support the scheduling theorems. The 95 percent confidence interval for its utility gain included zero, and an exact planning control performed better on those small tasks. The [pilot assessment](research/cost_of_knowing/rl-computation-pilot-20261209/ASSESSMENT.md) records the result and limitations.
-
-## Research record
-
-The [research notes](docs/provenance.md) describe artifact preservation and repository scope. The manuscript contains the mathematical arguments. Passing software checks does not prove those arguments or establish novelty.
+| `docs/` | Experimental scope, contribution and reproduction details |
 
 Citation metadata is in [CITATION.cff](CITATION.cff). There is no publication DOI or selected reuse license for this draft.

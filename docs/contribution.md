@@ -9,5 +9,3 @@ The remaining theoretical claim centers on the necessary and sufficient class-co
 The experimental study illustrates the cost of sampling in bounded synthetic workloads. Completed pilots finish sampled jobs immediately. Deferred pilots retain observed jobs for later scheduling. Both use the same sampled labels in paired comparisons. The known-proportions control receives initial class laws and keeps them fixed, which makes it different from the adaptive informed benchmark in the theorem.
 
 The plots normalize completion costs by a realized clairvoyant lower bound. They do not measure the theorem's asymptotic ratio to the informed benchmark. They also do not test the cap-uniform exponent, the arbitrary-partition necessity theorem or a production scheduler. The completed-pilot guarantee is not asserted for the deferred variant.
-
-The separate RL pilot investigates learned stopping in a small planning problem. It did not establish a utility improvement over its selected cheap control. Its results support neither the scheduling theorems nor a new RL algorithm claim.

@@ -8,7 +8,6 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEDULING = ROOT / 'project/cost-of-knowing-research-paper/experiments'
-RL = ROOT / 'research/cost_of_knowing/rl-computation-pilot-20261209'
 
 
 def fresh_output(value):
@@ -44,34 +43,13 @@ def scheduling(output, figures):
     return dict(study='scheduling', exact_matches=matches)
 
 
-def rl(output):
-    for name in ['pilot.py', 'PROTOCOL.md', 'frozen.json']:
-        shutil.copy2(RL / name, output / name)
-    shutil.copytree(RL / 'data', output / 'data')
-    run(output / 'pilot.py', 'mechanics')
-    run(output / 'pilot.py', 'analyze')
-    old = json.loads((RL / 'results.json').read_text())
-    new = json.loads((output / 'results.json').read_text())
-    if old['best_cheap'] != new['best_cheap']:
-        raise ValueError('Validation selected a different control')
-    difference = abs(old['primary_difference']-new['primary_difference'])
-    interval_difference = max(abs(a-b) for a,b in zip(old['primary_ci95'], new['primary_ci95']))
-    if max(difference, interval_difference) > 1e-10:
-        raise ValueError('RL primary result differs beyond numerical tolerance')
-    return dict(study='rl', primary_absolute_difference=difference,
-                interval_absolute_difference=interval_difference, tolerance=1e-10)
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('study', choices=['scheduling', 'rl'])
     parser.add_argument('--output', required=True)
     parser.add_argument('--figures', action='store_true')
     args = parser.parse_args()
-    if args.figures and args.study != 'scheduling':
-        parser.error('--figures is available for scheduling only')
     output = fresh_output(args.output)
-    result = scheduling(output, args.figures) if args.study == 'scheduling' else rl(output)
+    result = scheduling(output, args.figures)
     (output / 'reproduction.json').write_text(json.dumps(result, indent=2)+'\n')
     print(json.dumps(result, indent=2))
 
