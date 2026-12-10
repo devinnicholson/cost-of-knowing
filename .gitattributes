@@ -1,0 +1,4 @@
+# Preserve archived hashes, including CSV line endings.
+* -text
+*.pdf binary
+*.npz binary
