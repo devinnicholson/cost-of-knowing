@@ -1,0 +1,33 @@
+{
+  "description": "Imported scientific artifacts. Repository documentation and reproduction wrappers are versioned separately.",
+  "sha256": {
+    "project/cost-of-knowing-research-paper/main.tex": "ed40420d74026c930aa3c85646def4a613fda8651fa1a62469f86b3b0aad947a",
+    "project/cost-of-knowing-research-paper/main.pdf": "ecfaafd12669eb54c20a6b07babe2ca7d5d661eb2604b928a65b9ffa5397d7c4",
+    "project/cost-of-knowing-research-paper/figures/paired-table.tex": "29d6f34bfa36e487b5e8d5a866a4eb5e000cca82104e423b9683e4a817a795a6",
+    "project/cost-of-knowing-research-paper/figures/pilot-cost.pdf": "38c65bb5f89ba90faf49d0dbc3143468fa7b12ea4d5668f1278242307400c65d",
+    "project/cost-of-knowing-research-paper/figures/results-table.tex": "1cc6765060d49e2c6fbd923666c633e34014271b5f539cd266bdb6f554c92566",
+    "project/cost-of-knowing-research-paper/figures/scaling.pdf": "8724ad639dcd7b52dfae85b47ea933f9b3df2faab3bd771c8da572a7d36cdee9",
+    "project/cost-of-knowing-research-paper/experiments/checks.json": "368b22a5c9e2938e649016e00e29ffd0bf18fd9039691e7fd0b380ac98b62ce2",
+    "project/cost-of-knowing-research-paper/experiments/figures.py": "e21698e21673937cc94e0ad1b2e7980f2efbebccd4c9976c39331e3f25795619",
+    "project/cost-of-knowing-research-paper/experiments/manifest.json": "c56b1b40180bf385e30e1f8a76bce9a8b646376eaf76247e20cde35ebfa8006d",
+    "project/cost-of-knowing-research-paper/experiments/protocol.json": "bb17e1a9ac58b1c6ac60320a9173d6840d76d6443f6f50390b7421b295512556",
+    "project/cost-of-knowing-research-paper/experiments/rows.csv": "757b512b38b816407f894c14d43a22f98c3bd875a2caac2fe8d09a6a1cd51777",
+    "project/cost-of-knowing-research-paper/experiments/study.py": "21320c3374ccd194ff8d6757dfcc432b53616c839836d4b423885150159ade4d",
+    "project/cost-of-knowing-research-paper/experiments/summary.json": "cdcb1881bebac47a01323fc639d1554b108ba92576813b7fe04e347a8a039787",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/ASSESSMENT.md": "277f125b0695d90cc343c455940b0e8fa49d6979b7cad9ad108a02d97100702b",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/DIAGNOSTIC_ADDENDUM.md": "46ab446397fe01f3d78502d92454a4b390c86cb59110c2f3490305d5d552524e",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/PROTOCOL.md": "bf4fe97f9238a50c90c7e6a7dda3e4adfe0dd3189e6ff3011b9da906bbc553b4",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/data/test.npz": "ecc2c1a99b9a0f0c6cfcf962d3f63b608501ef863469ee74ae06f88d2089ccdf",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/data/train.npz": "56144164c7ea6e6f1595cbf034d93851074fcb7df138fb5494197065704d4d39",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/data/validation.npz": "41507a37ee9d99f6c61dfd0ed5dca78178e411cb764cecbfdd9d8c51e548f5fb",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/diagnostics.json": "f593a772a286f172da3d7a2974df0a397cb346705b75dc36d1a9eb9d768dd6a6",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/diagnostics.py": "599af68587a6d1b5edc0043b830f298bdb7c01e1a2c62c652e5a1543a0c1055e",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/exact_dp_control.npz": "37900751b8f7411153f139bfd84b7396bd05e6c148767dfc194ac7dca79d9108",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/frozen.json": "c92efc524579ec93213ad993237d0f13ba86edd75d96766b1f282678331ecd55",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/mechanics.json": "f97e4fa79c9ae10d4a41a4006102628743c88e3250121f10c13fc98a6612ca86",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/pilot.py": "a9e8f95f85675d5038950fe0053f7ca9d535742bee9513eebf910e0ad05389d7",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/requirements.txt": "9df19002667d640c75faab931e4f7a05a7def17d4481f9d639e8dbab86589f98",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/results.json": "b3df2e7d695daa2cc29619cd5cf0d33ef9193964b31623498891a1492619396c",
+    "research/cost_of_knowing/rl-computation-pilot-20261209/test_choices.npz": "2d29a40620b54abc3013465ba2e71c717f008ddba6ff5b957d5da4366444f2e4"
+  }
+}

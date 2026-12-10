@@ -1,0 +1,19 @@
+name: Scheduling reproducibility
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14.6'
+      - name: Verify archived artifacts
+        run: python scripts/verify.py
+      - name: Check scheduling properties
+        run: python -m unittest discover -s tests -v
+      - name: Reproduce recorded schedules
+        run: python scripts/reproduce.py scheduling --output runs/ci
