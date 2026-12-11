@@ -49,8 +49,6 @@ The [saved summary](experiments/summary.json) includes all pilot sizes, controls
 
 An [exact comparison](exploratory/adaptive-testing/FINDINGS.md) evaluated twenty small workloads against eight controls. Fourteen had no gap between the best initial control and the optimum. The two largest gaps were 2.89% and 2.26%, and looking ahead three operations reached the optimum in both. In the largest-gap example, the first two tests within a class leave the probability of the next job being short unchanged, while a third test determines the last job's duration. Planning far enough ahead lets the scheduler account for that later benefit.
 
-The next experimental comparison will use more than two possible durations and unequal execution caps to test when short lookahead remains sufficient. It will measure completion cost alongside policy computation time, with all methods receiving the same prior information. The [research plan](docs/future-work.md) describes the proposed comparison and the separate work on the theory's learning boundary.
-
 ## Repository contents
 
 | Path | Contents |
@@ -63,3 +61,11 @@ The next experimental comparison will use more than two possible durations and u
 | `exploratory/adaptive-testing/` | Separate exact diagnostic of adaptive testing controls |
 
 [CITATION.cff](CITATION.cff) provides citation metadata for the research code. Please record the commit used when reproducing results.
+
+## Continuing the research
+
+The next study will examine how much planning is useful when jobs have more than two possible durations and different execution caps. Small instances will have exact solutions, letting us measure how much completion cost remains above the optimum after short lookahead and how much computation deeper search needs to close that gap. The comparison will include completed and deferred pilots, updated posterior priorities and finite-population optimism, with the same prior information available to every method.
+
+If a meaningful gap remains after these controls, we'll investigate whether a learned policy can choose when to test or how far to plan at lower computational cost. That comparison would use held-out workloads and account for training as well as decision time, so any improvement would need to persist beyond the examples used to develop the policy. The completed binary study already shows that short lookahead can remove the largest observed gaps, which sets the standard a learned method would need to improve on.
+
+On the theory side, the [class-aware adaptation](docs/class-aware-adaptation.md) now makes the weaker upper guarantee explicit. The next comparison concerns whether the necessity argument and its extension to arbitrary public partitions follow from existing lower bounds. The [research plan](docs/future-work.md) gives the proposed experiments and comparison criteria, with new protocols and results to be recorded separately from the completed study.
