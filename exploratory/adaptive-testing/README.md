@@ -1,8 +1,10 @@
 # Exact adaptive-testing diagnostic
 
-This standalone study compares an exact Bayesian scheduling policy with eight adaptive and fixed-pilot controls on twenty small workloads. It is separate from the manuscript experiments and contains no RL training.
+This study compares an exact Bayesian scheduling policy with eight adaptive and fixed-pilot controls on twenty workloads of six to nine jobs. Fourteen cases have no gap between the best initial control and the optimum. The two largest gaps are 2.89% and 2.26%, and three-operation lookahead reaches the optimum in both.
 
-Two initial gaps above two percent disappear with three-operation lookahead. The evidence does not justify an RL pilot on these examples. [Findings](FINDINGS.md) explains the result and its limits. [Model](MODEL.md) describes the finite-population belief updates and cost calculation.
+The largest-gap example reveals a delayed benefit from testing. The first two observations within a class leave the next job's chance of being short unchanged, while a third observation determines the last job's duration. A deeper lookahead accounts for this later benefit when choosing the first operation. [Findings](FINDINGS.md) gives the exact costs and the effect of tie-breaking, while [Model](MODEL.md) describes the belief updates.
+
+The [next comparison](../../docs/future-work.md) will test more than two possible durations and unequal caps, measuring the remaining excess completion cost and the computation required by deeper lookahead.
 
 ## Reproduce
 

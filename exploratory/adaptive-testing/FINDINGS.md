@@ -2,11 +2,11 @@
 
 9 December 2026
 
-## Decision
+## Main finding
 
-Do not proceed to an RL pilot on these examples. The frozen screen found two cases with more than a two percent improvement available beyond the initial controls. Three-operation lookahead reached the exact optimum in both. Exact optimization itself took about 65 milliseconds from a fresh model on those eight-job cases. These results do not establish an unmet need for a trained controller.
+Across twenty small workloads, fourteen had no gap between the best initial control and the exact optimum. The two largest gaps were 2.89% and 2.26%, and three-operation lookahead reached the optimum in both. In the largest-gap example, the first two observations within a class leave the next job's chance of being short unchanged, while a third determines the last job's duration. Looking far enough ahead captures the benefit of that final deduction when choosing whether to test.
 
-This conclusion concerns the declared small binary workloads. It does not establish that short lookahead is generally optimal, that RL cannot improve larger workloads, or that the paper's learning boundary is sharp in its convergence rate. The manuscript and its archived experiments were not changed.
+These results cover the declared binary workloads and priors. Exact optimization took about 65 milliseconds from a fresh model on the two eight-job cases, making it a practical reference for this comparison. The calculation includes policy construction and expected-value evaluation. No learned controller was evaluated.
 
 ## Frozen comparison
 
@@ -41,7 +41,7 @@ The follow-up protocol was written after the primary results and before the diag
 
 Three-operation lookahead with the original tie rule matched the optimum in five of these six cases. The remaining three-class threshold case retained a gap of about 0.0464% for that control. Four-operation lookahead with test-favoring ties reached the optimum there. These are post hoc findings, not a claim that one selected policy is optimal on all twenty cases or on larger workloads.
 
-The deeper score calculation was not always better when deployed with replanning. For example, in the six-job cap-two threshold case, one-operation lookahead costs 94/3 and two-operation lookahead costs 569/18. Both use the same fixed continuation rule. This observation illustrates the difference between a planning score and the policy that repeatedly recomputes it. It has not received a separate novelty audit and does not justify expanding this investigation.
+The deeper score calculation was not always better when deployed with replanning. For example, in the six-job cap-two threshold case, one-operation lookahead costs 94/3 and two-operation lookahead costs 569/18. Both use the same fixed continuation rule. This observation illustrates the difference between a planning score and the policy that repeatedly recomputes it. The comparison measures the deployed policy's total cost, which accounts for the decisions made after each new observation.
 
 ## Correctness and computation
 
@@ -53,8 +53,8 @@ All twenty cases finished within the frozen limits. The largest compressed state
 
 Fresh-model expected-value calculations on those two cases took about 64 to 65 milliseconds for the optimum and 24 to 31 milliseconds for three-operation lookahead. These timings include policy construction and expected-value evaluation, not just one deployed decision. They are descriptive single-run measurements, not a throughput benchmark. They do show that exact solutions to these examples are inexpensive to obtain.
 
-## Consequence for further research
+## Next comparison
 
-The examples show why a fixed pilot or shallow control can make adaptive testing look more promising than it is after stronger comparisons. They do not supply a demonstrated advantage for RL or a publication contribution. The two larger gaps disappear with a conventional lookahead extension, and the three-class screen failed before that extension.
+The remaining question is how much planning is useful when classes have more than two possible durations and different execution caps. The next study will retain exact solutions on small cases and compare pilot policies with posterior priorities, finite-population optimism and lookahead depths one through four. Cases and comparisons will be fixed before evaluation, with the same prior information available to every method.
 
-A future learned-policy study would need a different, independently motivated setting where good sequential decisions remain expensive and simple adaptive controls leave a meaningful loss. Increasing the state space solely to make the exact solver fail would not establish that need. No RL training, cloud job or GPU experiment was launched.
+Both completion cost and repeated measurements of policy computation time will be reported. The comparison will measure how much excess completion cost remains after short lookahead and what deeper search costs to remove it. A learned controller would need to improve that tradeoff on new class multisets, accounting for any training information it uses. The detailed [research plan](../../docs/future-work.md) describes this proposed follow-up. The saved results above are from the completed binary study.

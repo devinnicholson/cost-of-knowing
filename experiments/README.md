@@ -20,4 +20,4 @@ The primary comparison uses identical labels and samples for completed and defer
 
 The protocol's cap, controls and scaling_methods fields document the choices implemented by study.py. Those three fields are not a generic configuration interface. The implemented choices agree with the saved protocol.
 
-This study measures synthetic machine waiting costs. It does not measure CPU speed, energy, GPU utilization or production-system performance.
+With four samples per class, deferral reduces normalized cost from 1.140 to 1.097 on pure classes and from 1.422 to 1.407 on mixed classes. Near the testing threshold, both learned policies cost more than raw execution. Increasing the completed pilot from four samples to eleven raises pure-class cost to 1.340, where a single observation already identifies each class. The [summary](summary.json) includes the paired uncertainty estimates and every tested pilot size. All of these values measure completion costs in the synthetic model.

@@ -6,7 +6,7 @@ Devin Nicholson
 
 [Project page](https://www.devinnicholson.com/writeups/cost-of-knowing/index.html) · [Presentation](docs/presentation.md) · [Experiments](experiments) · [Reproduction](docs/reproduction.md) · [Research context](docs/contribution.md)
 
-Testing a job reveals its duration and delays every unfinished job. When jobs share a type, a few tests can help order the remaining workload. This repository studies that tradeoff through a scheduling simulator, a frozen experimental protocol and 17,100 recorded schedules.
+Testing a job reveals its duration and delays every unfinished job. When jobs share a type, a few tests can help order the remaining workload. The experiments measure how the number of samples and the order of their execution affect total completion cost, with 17,100 schedules generated under a fixed protocol.
 
 ## Research question
 
@@ -41,9 +41,15 @@ Each row below uses 16 classes of 32 jobs and 100 seeded permutations. The learn
 | All long | 1.000 | 1.117 | 1.125 |
 | All short | 2.000 | 1.000 | 1.000 |
 
-Paid sampling reduces cost on some workloads and increases it on others. Completing sampled jobs immediately also changes the waiting cost of the remaining jobs, which the paired comparison with deferred execution isolates.
+On pure classes, deferring positive sampled jobs reduces normalized cost from 1.140 to 1.097 while using exactly the same observations. Near the testing threshold, both learned policies cost more than running every job without testing, because the benefit of their estimated priorities doesn't cover the delay from collecting samples.
 
 The [saved summary](experiments/summary.json) includes all pilot sizes, controls and paired uncertainty estimates. These finite synthetic experiments illustrate sampling costs. They do not establish an asymptotic convergence rate or measure production throughput. The clairvoyant lower bound used here differs from the informed benchmark in the theory.
+
+## What adaptive decisions added
+
+An [exact comparison](exploratory/adaptive-testing/FINDINGS.md) evaluated twenty small workloads against eight controls. Fourteen had no gap between the best initial control and the optimum. The two largest gaps were 2.89% and 2.26%, and looking ahead three operations reached the optimum in both. In the largest-gap example, the first two tests within a class leave the probability of the next job being short unchanged, while a third test determines the last job's duration. Planning far enough ahead lets the scheduler account for that later benefit.
+
+The next experimental comparison will use more than two possible durations and unequal execution caps to test when short lookahead remains sufficient. It will measure completion cost alongside policy computation time, with all methods receiving the same prior information. The [research plan](docs/future-work.md) describes the proposed comparison and the separate work on the theory's learning boundary.
 
 ## Repository contents
 
@@ -55,7 +61,5 @@ The [saved summary](experiments/summary.json) includes all pilot sizes, controls
 | `tests/` | Machine accounting and scheduling priority checks |
 | `docs/` | Research context, presentation and reproduction instructions |
 | `exploratory/adaptive-testing/` | Separate exact diagnostic of adaptive testing controls |
-
-The [adaptive testing diagnostic](exploratory/adaptive-testing/FINDINGS.md) found no remaining improvement that justified an RL pilot after stronger controls were included. Its protocol and negative results are retained separately from the main experiment.
 
 [CITATION.cff](CITATION.cff) provides citation metadata for the research code. Please record the commit used when reproducing results.

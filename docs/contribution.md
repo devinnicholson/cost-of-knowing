@@ -16,7 +16,7 @@ Rozhoň's [Test or Run? Scheduling Jobs of Unknown Length](https://arxiv.org/abs
 
 The stop-loss priority also comes from prior scheduling work. Levi, Magnanti and Shaposhnik derive it for heterogeneous jobs with mandatory testing in [Scheduling with Testing of Heterogeneous Jobs](https://doi.org/10.1287/mnsc.2023.4833). Their optional-testing model executes an untested job for its realized duration, while this paper charges the public cap. The manuscript derives the value formula for that capped model.
 
-The paper's contribution centers on the necessary and sufficient class-count boundary and its completion-cost lower bound. It adapts established scheduling methods to prove the upper guarantee. The extensions use established scheduling principles. The novelty of the complete result remains subject to external review.
+A constructive adaptation of the prior bounded method, combined with the paper's cap-transfer argument, also gives vanishing relative loss when $K=o(n)$, with a bound of $1+805(K/n)^{1/12}$. The paper improves the exponent to $1/9$, although neither rate has a matching lower bound. The necessity proof supplies the other half of the boundary, showing how the cost of discovering class types creates a persistent completion-time penalty even when tests and executions can be interleaved. The remaining literature comparison concerns whether that lower bound or the arbitrary-partition conclusion follows from an existing result.
 
 ## What the experiments establish
 
@@ -24,4 +24,6 @@ The synthetic study compares two ways to use a paid pilot sample. Completed pilo
 
 The known-proportions control receives the initial class laws and keeps them fixed. The theorem's informed benchmark can update its decisions as the finite population is depleted. The experimental control therefore differs from that benchmark.
 
-Plots divide completion costs by a realized clairvoyant lower bound, which uses all job durations before scheduling. They illustrate finite sampling costs and do not establish the theorem's asymptotic rate. These experiments do not establish the completed-pilot guarantee for the deferred variant. CPU throughput, energy use and production scheduling performance are outside this study.
+On the pure-class workloads, deferring positive pilot jobs reduces normalized cost from 1.140 to 1.097 at four samples per class. Increasing the completed pilot to eleven samples raises cost to 1.340, even though one sample already identifies each pure class. Near the testing threshold, both four-sample policies exceed the cost of raw execution. These comparisons show how pilot size and execution order affect the cost of using estimated priorities.
+
+Plots divide completion costs by a realized clairvoyant lower bound, which uses all job durations before scheduling. The tests cover finite binary workloads with a common cap, so the growing-cap guarantee rests on the proof. The deferred variant also needs its own analysis before the completed-pilot guarantee can be applied to it.
