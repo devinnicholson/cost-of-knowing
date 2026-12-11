@@ -6,7 +6,7 @@ Devin Nicholson
 
 [Project page](https://www.devinnicholson.com/writeups/cost-of-knowing/index.html) · [Presentation](docs/presentation.md) · [Experiments](experiments) · [Reproduction](docs/reproduction.md) · [Research context](docs/contribution.md)
 
-Testing a job reveals its duration and delays every unfinished job. When jobs share a type, a few tests can help order the remaining workload. The experiments measure how the number of samples and the order of their execution affect total completion cost, with 17,100 schedules generated under a fixed protocol.
+Testing a job reveals its duration while every unfinished job waits, and when jobs share a type, a few tests can help order the remaining workload. The experiments measure how the number of samples and the order of their execution affect total completion cost, with 17,100 schedules generated under a fixed protocol.
 
 ## Research question
 
@@ -43,7 +43,7 @@ Each row below uses 16 classes of 32 jobs and 100 seeded permutations. The learn
 
 On pure classes, deferring positive sampled jobs reduces normalized cost from 1.140 to 1.097 while using exactly the same observations. Near the testing threshold, both learned policies cost more than running every job without testing, because the benefit of their estimated priorities doesn't cover the delay from collecting samples.
 
-The [saved summary](experiments/summary.json) includes all pilot sizes, controls and paired uncertainty estimates. These finite synthetic experiments illustrate sampling costs. They do not establish an asymptotic convergence rate or measure production throughput. The clairvoyant lower bound used here differs from the informed benchmark in the theory.
+The [saved summary](experiments/summary.json) includes all pilot sizes, controls and paired uncertainty estimates. These finite synthetic experiments measure sampling costs in the model, with the asymptotic guarantee established separately by the proof. The clairvoyant lower bound used here knows each job's duration, making it stronger than the theory's informed benchmark, which knows only the class multisets.
 
 ## What adaptive decisions added
 

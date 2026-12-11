@@ -8,9 +8,9 @@ The earlier proof architecture appears in [Rozhoň, Test or Run? Scheduling Jobs
 
 ## Model and conclusion
 
-There are n jobs in K nonempty public classes, with class sizes m_c. Each class has a fixed hidden multiset in [0,u_c], where the public cap u_c is finite and at least one. Its occurrences are uniformly assigned to labels, independently across classes. A test takes one unit and reveals the duration. Raw execution takes u_c and reveals no hidden duration. Operations are nonpreemptive, but a revealed execution may be deferred. All jobs are available initially, and cost is the sum of completion times. Ann is the infimum expected cost over policies that know the class multisets but not their assignments.
+There are $n$ jobs in $K$ nonempty public classes, with class sizes $m_c$. Each class has a fixed hidden multiset in $[0,u_c]$, where the public cap $u_c$ is finite and at least one. Its occurrences are uniformly assigned to labels, independently across classes. A test takes one unit and reveals the duration. Raw execution takes $u_c$ and reveals no hidden duration. Operations are nonpreemptive, but a revealed execution may be deferred. All jobs are available initially, and cost is the sum of completion times. The informed benchmark $\operatorname{Ann}$ is the infimum expected cost over policies that know the class multisets but not their assignments.
 
-Write a=K/n. The resulting bounds are
+Write $a=K/n$. The resulting bounds are
 
 $$
 \mathbb E C_L\leq\operatorname{Ann}+40(U+1)n^2a^{1/4}
@@ -31,15 +31,15 @@ These conservative constants give the same sufficient condition as the report, w
 
 ## 1. Retain classes in a single fluid problem
 
-Let D_c be class c's empirical law and let w_c=m_c/n. For each law, define its testing threshold tau_c by
+Let $D_c$ be class $c$'s empirical law and let $w_c=m_c/n$. For each law, define its testing threshold $\tau_c$ by
 
 $$
 \int(\tau_c-p)_+\,dD_c(p)=1.
 $$
 
-Choose a threshold selector that immediately processes outcomes below tau_c and defers those above it, with a fixed convention at equality. Let b_c be its immediate completion probability and nu_c the residual measure. The resulting testing block has completion mass b_c and work per completion tau_c. Its residual blocks have lengths at least tau_c. This is Rozhoň's Lemma 3.1 and the block construction preceding Theorem 3.3, applied separately to each class.
+Choose a threshold selector that immediately processes outcomes below $\tau_c$ and defers those above it, with a fixed convention at equality. Let $b_c$ be its immediate completion probability and $\nu_c$ the residual measure. The resulting testing block has completion mass $b_c$ and work per completion $\tau_c$. Its residual blocks have lengths at least $\tau_c$. This is Rozhoň's Lemma 3.1 and the block construction preceding Theorem 3.3, applied separately to each class.
 
-For tested fractions q_c in [0,1], form the single global completion measure
+For tested fractions $q_c\in[0,1]$, form the single global completion measure
 
 $$
 M_q=\sum_c w_c\left[q_c(b_c\delta_{\tau_c}+\nu_c)
@@ -49,9 +49,9 @@ M_q=\sum_c w_c\left[q_c(b_c\delta_{\tau_c}+\nu_c)
 \tag{3}
 $$
 
-The objective contains cross-class pair terms. It is not the sum of isolated class completion costs.
+The objective includes the waiting cost that each class imposes on the others through its cross-class pair terms.
 
-To extend the prior fluid-envelope argument, consider a finitely supported D_c with cell probabilities d_cj and positive lengths p_cj. At a work budget x, use tested masses t_c, raw completion masses r_c, and processed positive masses z_cj with
+To extend the prior fluid-envelope argument, consider a finitely supported $D_c$ with cell probabilities $d_{cj}$ and positive lengths $p_{cj}$. At a work budget $x$, use tested masses $t_c$, raw completion masses $r_c$, and processed positive masses $z_{cj}$ with
 
 $$
 0\leq t_c\leq w_cq_c,\quad
@@ -64,17 +64,17 @@ $$
 \tag{4}
 $$
 
-The completed mass is the sum over c of d_c0 t_c+r_c+sum_j z_cj. Every fluid schedule obeys these constraints. The replacement argument in prior Claim 3.5 applies within each class, representing its tested completions by its testing and deferred blocks using no more work. Combining these representations gives a fractional-knapsack selection from M_q.
+The completed mass is $\sum_c(d_{c0}t_c+r_c+\sum_{j>0}z_{cj})$. Every fluid schedule obeys these constraints. The replacement argument in prior Claim 3.5 applies within each class, representing its tested completions by its testing and deferred blocks using no more work. Combining these representations gives a fractional-knapsack selection from $M_q$.
 
 Conversely, sort all blocks together by work per completion. Each testing block precedes its own deferred blocks, so this global order respects every exposure constraint. It attains the knapsack envelope at every budget. This proves (3) as the optimum fluid value, including interactions between classes.
 
-There is no difficult continuous optimization over q in this model. The tested completion measure is the law of max(P_c,tau_c). If tau_c is below u_c, all its values are at most u_c, so replacing a raw block by tested mass weakly lowers the global shortest-first objective. If tau_c is at least u_c, the raw block is weakly preferable. Thus q_c can be chosen in {0,1}. This argument uses P_c at most u_c. It would need revision for a different raw-execution model.
+The testing fraction can be chosen without continuous optimization over $q$. The tested completion measure is the law of $\max(P_c,\tau_c)$. If $\tau_c<u_c$, all its values are at most $u_c$, so replacing a raw block by tested mass weakly lowers the global shortest-first objective. If $\tau_c\geq u_c$, the raw block is weakly preferable. Thus $q_c\in\{0,1\}$ can be chosen. This argument uses $P_c\leq u_c$. It would need revision for a different raw-execution model.
 
 ## 2. An expected bound for predictable testing
 
-Consider one class of size m and one cell containing proportion d of its occurrences. List the class's first-touch values as a latent uniform permutation. Let Y_l indicate whether its lth value belongs to the cell and let A_l indicate that this first touch is a test. Strengthen the benchmark by revealing raw outcomes after completion. Before a first touch, A_l is predictable and the next occurrence is uniform among the remaining occurrences. Adaptive choices of which class to visit do not reveal an untouched value.
+Consider one class of size $m$ and one cell containing proportion $d$ of its occurrences. List the class's first-touch values as a latent uniform permutation. Let $Y_l$ indicate whether its $l$th value belongs to the cell and let $A_l$ indicate that this first touch is a test. Strengthen the benchmark by revealing raw outcomes after completion. Before a first touch, $A_l$ is predictable and the next occurrence is uniform among the remaining occurrences. Adaptive choices of which class to visit do not reveal an untouched value.
 
-Let $\mu_{l-1}$ be the remaining cell fraction. At each class prefix k,
+Let $\mu_{l-1}$ be the remaining cell fraction. At each class prefix $k$,
 
 $$
 \sum_{l\leq k}A_l(Y_l-d)
@@ -83,14 +83,14 @@ $$
 \tag{5}
 $$
 
-The first sum is a martingale, indexed by global first touches with zero increments on other classes. Its expected quadratic variation is at most md, so its expected maximum absolute value is at most $2\sqrt{md}$. For m greater than one, the finite-population variance formula gives
+The first sum is a martingale, indexed by global first touches with zero increments on other classes. Its expected quadratic variation is at most $md$, so its expected maximum absolute value is at most $2\sqrt{md}$. For $m>1$, the finite-population variance formula gives
 
 $$
 \operatorname{Var}(\mu_{l-1})
 =d(1-d)\frac{l-1}{(m-1)(m-l+1)}.
 $$
 
-Taking absolute expectations and summing bounds the second term in (5), uniformly over k, by $2\sqrt{md}$. For m=1 the depletion drift is zero. Hence
+Taking absolute expectations and summing bounds the second term in (5), uniformly over $k$, by $2\sqrt{md}$. For $m=1$ the depletion drift is zero. Hence
 
 $$
 \mathbb E\max_{k\leq m}
@@ -99,11 +99,11 @@ $$
 \tag{6}
 $$
 
-The estimate holds for the full class, not just a prefix separated from exhaustion. It uses the same finite-population variance underlying the source's sampling estimates, together with a martingale maximum bound. This replaces the source's truncated simultaneous high-probability event. It introduces no logarithmic restriction on K/n.
+The estimate holds for the full class, not just a prefix separated from exhaustion. It uses the same finite-population variance underlying the source's sampling estimates, together with a martingale maximum bound. This replaces the source's truncated simultaneous high-probability event. It introduces no logarithmic restriction on $K/n$.
 
 ## 3. Lower-bound the adaptive informed benchmark
 
-Use J positive grid cells in each class, with endpoints j u_c/J, and keep zero separate. Rounding upward changes any duration by at most h=U/J and keeps it below its class cap. For each class-cell pair let Delta_cj denote the maximum discrepancy in (6). Cauchy–Schwarz gives
+Use $J$ positive grid cells in each class, with endpoints $ju_c/J$, and keep zero separate. Rounding upward changes any duration by at most $h=U/J$ and keeps it below its class cap. For each class-cell pair, let $\Delta_{cj}$ denote the maximum discrepancy in (6). Cauchy–Schwarz gives
 
 $$
 \mathbb E\sum_{c,j}\Delta_{cj}
@@ -112,18 +112,18 @@ $$
 \tag{7}
 $$
 
-Fix a realized finite schedule and take q_c to be its final tested fraction. At any operation boundary, the number of completed tested jobs in a cell is at most its expected proportion of that class's test count plus Delta_cj. Remove only this excess from the positive completion counts. The total removed mass and excess zero completions are at most delta=sum Delta_cj/n. The remaining aggregate state satisfies (4), and its rounded work is at most the real work plus hn.
+Fix a realized finite schedule and take $q_c$ to be its final tested fraction. At any operation boundary, the number of completed tested jobs in a cell is at most its expected proportion of that class's test count plus $\Delta_{cj}$. Remove only this excess from the positive completion counts. The total removed mass and excess zero completions are at most $\delta=\sum_{c,j}\Delta_{cj}/n$. The remaining aggregate state satisfies (4), and its rounded work is at most the real work plus $hn$.
 
-Normalize time by n and completed counts by n. If K_(M_q^+) is the knapsack completion curve for the rounded block measure, then
+Normalize time and completed counts by $n$. If $K_{M_q^+}$ is the knapsack completion curve for the rounded block measure, then
 
 $$
 C_{\rm finite}(x)\leq K_{M_q^+}(x+h)+\delta.
 \tag{8}
 $$
 
-The curve inequality also holds between operation boundaries by monotonicity. Idling may be removed. Both schedules have normalized makespan at most U+1. Integrating unfinished mass in (8) loses at most h+(U+1)delta. Minimizing over q only weakens the lower bound.
+The curve inequality also holds between operation boundaries by monotonicity. Idling may be removed. Both schedules have normalized makespan at most $U+1$. Integrating unfinished mass in (8) loses at most $h+(U+1)\delta$. Minimizing over $q$ only weakens the lower bound.
 
-Write Phi_J for the optimum fluid value of this rounded instance. Both the lower comparison and the learner below use this same grid, so no comparison of optimal selectors before and after rounding is needed. Therefore
+Write $\Phi_J$ for the optimum fluid value of this rounded instance. Both the lower comparison and the learner below use this same grid, so no comparison of optimal selectors before and after rounding is needed. Therefore
 
 $$
 \frac{\operatorname{Ann}}{n^2}
@@ -136,18 +136,18 @@ The bound is uniform over all class sizes. It does not condition a fixed-prefix 
 
 ## 4. Implement and perturb a global learned plan
 
-A full-grid plan records classwise test probabilities and selectors, and one global block order respecting each class's test-before-deferred constraint. Before any reveal, mark each label in class c independently for testing with probability q_c. Process each testing block in a uniform label order. After a reveal, use the specified selector mark to decide immediate versus deferred execution, then execute raw and deferred blocks in their prescribed order.
+A full-grid plan records classwise test probabilities and selectors, and one global block order respecting each class's test-before-deferred constraint. Before any reveal, mark each label in class $c$ independently for testing with probability $q_c$. Process each testing block in a uniform label order. After a reveal, use the specified selector mark to decide immediate versus deferred execution, then execute raw and deferred blocks in their prescribed order.
 
 This is a class-aware version of the implementation in prior Claim 3.11. A learned block may have positive work but zero completion mass under the true law. Work and completion mass are therefore tracked separately, with no division by a true completion mass.
 
-For a fixed plan pi, its expected contribution for a pair of class-type inputs is a symmetric kernel H_pi bounded between zero and 2(U+1). A pair contributes the work performed on either job before the first member finishes. Uniform relative queue order and independent marks determine this kernel. Its fluid area for a measure mu on class-type pairs is
+For a fixed plan $\pi$, its expected contribution for a pair of class-type inputs is a symmetric kernel $H_\pi$ bounded between zero and $2(U+1)$. A pair contributes the work performed on either job before the first member finishes. Uniform relative queue order and independent marks determine this kernel. Its fluid area for a measure $\mu$ on class-type pairs is
 
 $$
 F_\pi(\mu)=\frac12\iint H_\pi(x,y)\,d\mu(x)d\mu(y).
 \tag{10}
 $$
 
-The sum over distinct occurrences is this product expansion with its diagonal removed. Adding each job's own work changes the expression by at most 2(U+1)n. This gives the uniform implementation bound
+The sum over distinct occurrences is this product expansion with its diagonal removed. Adding each job's own work changes the expression by at most $2(U+1)n$. This gives the uniform implementation bound
 
 $$
 \left|\mathbb E C_\pi-n^2F_\pi(\mu)\right|
@@ -155,7 +155,7 @@ $$
 \tag{11}
 $$
 
-Here mu is normalized by the original n. The same bound holds for a surviving subpopulation, with the right side still bounded by 2(U+1)n. For measures mu and eta with mass at most one, expanding the difference of their product measures gives
+Here $\mu$ is normalized by the original $n$. The same bound holds for a surviving subpopulation, with the right side still bounded by $2(U+1)n$. For measures $\mu$ and $\eta$ with mass at most one, expanding the difference of their product measures gives
 
 $$
 |F_\pi(\mu)-F_\pi(\eta)|
@@ -167,9 +167,9 @@ Taking the minimum over the same full-grid plan family preserves this estimate. 
 
 ## 5. Learn with unequal class sizes
 
-Choose rho in (0,1] and sample k_c=min(m_c,ceil(rho m_c)) labels per class. Test them, retain positive sample jobs for later execution, and estimate their rounded histograms. The total sample count S satisfies S at most rho n+K. A completely sampled class contributes no surviving jobs.
+Choose $\rho\in(0,1]$ and sample $k_c=\min(m_c,\lceil\rho m_c\rceil)$ labels per class. Test them, retain positive sample jobs for later execution, and estimate their rounded histograms. The total sample count $S$ satisfies $S\leq\rho n+K$. A completely sampled class contributes no surviving jobs.
 
-Normalize all measures by the original n. Let mu be the full rounded class-type measure, mu_rem the survivor measure, and mu_hat the measure using the survivor class sizes but pilot empirical laws. The usual finite-population histogram estimate gives
+Normalize all measures by the original $n$. Let $\mu$ be the full rounded class-type measure, $\mu_{\rm rem}$ the survivor measure, and $\widehat\mu$ the measure using the survivor class sizes but pilot empirical laws. The usual finite-population histogram estimate gives
 
 $$
 e=\mathbb E\sum_c\frac{m_c}{n}
@@ -181,9 +181,9 @@ e=\mathbb E\sum_c\frac{m_c}{n}
 \tag{13}
 $$
 
-The second estimate is conservative and also covers exhausted classes. Select a minimizing full-grid plan for mu_hat and run it on the survivors. Conditional on the pilot, the surviving class assignments remain independently uniform. Apply (11) there. Applying (12) twice compares the learned plan with the optimal plan for mu_rem. Since mu_rem is a submeasure of mu and all kernels are nonnegative, its optimal fluid cost is no greater than that of mu.
+The second estimate is conservative and also covers exhausted classes. Select a minimizing full-grid plan for $\widehat\mu$ and run it on the survivors. Conditional on the pilot, the surviving class assignments remain independently uniform. Apply (11) there. Applying (12) twice compares the learned plan with the optimal plan for $\mu_{\rm rem}$. Since $\mu_{\rm rem}$ is a submeasure of $\mu$ and all kernels are nonnegative, its optimal fluid cost is no greater than that of $\mu$.
 
-The tests in the pilot prefix and the final executions of positive pilot jobs add at most 2(U+1)nS to the survivor cost. This charges the delay imposed on all unfinished jobs. Physical durations are no greater than the rounded durations supplied to the plan. The common rounded fluid comparison gives
+The tests in the pilot prefix and the final executions of positive pilot jobs add at most $2(U+1)nS$ to the survivor cost. This charges the delay imposed on all unfinished jobs. Physical durations are no greater than the rounded durations supplied to the plan. The common rounded fluid comparison gives
 
 $$
 \frac{\mathbb E C_L}{n^2}
@@ -196,7 +196,7 @@ $$
 
 Take $\rho=a^{1/4}$ and $J=\lceil a^{-1/4}\rceil$ in both (9) and (14). Since $J+1\leq3a^{-1/4}$, $a\leq a^{1/4}$, and $1/n\leq a$, their combined remainder is at most $(23+8\sqrt3)(U+1)a^{1/4}$. This coefficient is less than 40, proving (1).
 
-Every completion requires at least one unit of machine work, so Ann is at least n(n+1)/2. Consequently (1) implies
+Every completion requires at least one unit of machine work, so $\operatorname{Ann}\geq n(n+1)/2$. Consequently (1) implies
 
 $$
 \frac{\mathbb E C_L}{\operatorname{Ann}}
@@ -204,20 +204,20 @@ $$
 \tag{15}
 $$
 
-This completes the bounded adaptation. No minimum class size and no fixed-K assumption has been used.
+This completes the bounded adaptation. No minimum class size and no fixed-$K$ assumption has been used.
 
 ## 6. Transfer any bounded learner to arbitrary caps
 
-This section is additional to the prior fluid proof. It uses the current manuscript's information-preserving projection and pairwise restoration argument. A black-box citation to Theorem 3.7 alone does not establish it.
+This section extends the bounded fluid comparison to arbitrary caps using the information-preserving projection and pairwise restoration argument from *The Cost of Knowing*.
 
-Fix B at least two. Require tests in classes with original cap greater than B. Replacing a raw operation by an adjacent test and execution increases its duration by a factor at most 1+1/B, while any extra observation can be suppressed. Thus
+Fix $B\geq2$. Require tests in classes with original cap greater than $B$. Replacing a raw operation by an adjacent test and execution increases its duration by a factor at most $1+1/B$, while any extra observation can be suppressed. Thus
 
 $$
 \operatorname{Ann}_{\rm mix}\leq(1+1/B)\operatorname{Ann}.
 \tag{16}
 $$
 
-Keep all original classes. Give high classes virtual cap B+2 and clipped test outcomes q=min(p,B). Let t count jobs with p>B in these classes and set
+Keep all original classes. Give high classes virtual cap $B+2$ and clipped test outcomes $q=\min(p,B)$. Let $t$ count jobs with $p>B$ in these classes and set
 
 $$
 \Delta=\sum_{i\in T}(p_i-B)
@@ -225,18 +225,18 @@ $$
 \tag{17}
 $$
 
-For the benchmark, a clipped B outcome can be refined by drawing an unused original occurrence from that same class's list of values at least B. The lists are fixed constants of the comparison policy, not hidden assignments supplied to the learner. This sequential refinement reproduces the original transcript under adaptive label choices. Compressing the physical clock saves at least Delta by self-and-pair accounting, giving
+For the benchmark, a clipped $B$ outcome can be refined by drawing an unused original occurrence from that same class's list of values at least $B$. The lists are fixed constants of the comparison policy, not hidden assignments supplied to the learner. This sequential refinement reproduces the original transcript under adaptive label choices. Compressing the physical clock saves at least $\Delta$ by self-and-pair accounting, giving
 
 $$
 \operatorname{Ann}_v\leq\operatorname{Ann}_{\rm mix}-\Delta.
 \tag{18}
 $$
 
-The pointwise benchmark infimum makes this comparison policy admissible. It is not a single algorithm that discovers the original lists from clipped observations.
+The benchmark infimum is taken separately for each instance, allowing the comparison policy to use its fixed lists without revealing them to the learner.
 
-An arbitrary bounded learner on the virtual instance need not test every high-class job. Normalize any requested high raw operation by testing and immediately executing its clipped duration, in time at most B+1. Suppress the test outcome from the original learner and advance its private clock by its requested B+2. Its simulated transcript is unchanged and the physical virtual schedule is shorter. All jobs were available initially and elapsed time reveals no outside information, so this clock compression is legal.
+An arbitrary bounded learner on the virtual instance need not test every high-class job. Normalize any requested high raw operation by testing and immediately executing its clipped duration, in time at most $B+1$. Suppress the test outcome from the original learner and advance its private clock by its requested $B+2$. Its simulated transcript is unchanged and the physical virtual schedule is shorter. All jobs were available initially and elapsed time reveals no outside information, so this clock compression is legal.
 
-Now defer real tail executions from this normalized virtual schedule and finish them in increasing real duration. Relative to the virtual schedule, the self-and-pair tail increments total Delta plus at most one per pair involving a tail. Therefore
+Now defer real tail executions from this normalized virtual schedule and finish them in increasing real duration. Relative to the virtual schedule, the self-and-pair tail increments total $\Delta$ plus at most one per pair involving a tail. Therefore
 
 $$
 C_{\rm real}\leq C_{v,\rm normalized}+\Delta+nt,
@@ -245,7 +245,7 @@ nt\leq\frac{2\operatorname{Ann}_{\rm mix}}{\sqrt{B+1}}.
 \tag{19}
 $$
 
-For the second inequality, the mixed clairvoyant cost is at least n(n+1)/2 and at least (B+1)t(t+1)/2. Take their geometric mean and then use the informed cost as an upper bound on the clairvoyant cost.
+For the second inequality, the mixed clairvoyant cost is at least $n(n+1)/2$ and at least $(B+1)t(t+1)/2$. Take their geometric mean and then use the informed cost as an upper bound on the clairvoyant cost.
 
 If a bounded learner has relative excess $\epsilon_{B+2}$, normalization and (18)–(19) give
 
@@ -262,9 +262,9 @@ $$
 \tag{20}
 $$
 
-Ordinary clipping monotonicity would leave an uncontrolled positive Delta. The subtraction in (18) is essential.
+Ordinary clipping monotonicity would leave an uncontrolled positive $\Delta$. The subtraction in (18) is essential.
 
-For (15), choose $B=\max(2,a^{-1/6})$. Then $B+3\leq5a^{-1/6}$. With $x=a^{1/12}$, $\epsilon_{B+2}$ is at most 400x, restoration adds at most 2x, and forcing adds a factor at most 1+x. Since x is at most one,
+For (15), choose $B=\max(2,a^{-1/6})$. Then $B+3\leq5a^{-1/6}$. With $x=a^{1/12}$, $\epsilon_{B+2}$ is at most $400x$, restoration adds at most $2x$, and forcing adds a factor at most $1+x$. Since $x\leq1$,
 
 $$
 (1+x)(1+402x)\leq1+805x,
@@ -274,4 +274,4 @@ proving (2). This is a weaker sufficient rate than our manuscript's rate, but it
 
 ## Relation to the report
 
-The adaptation recovers vanishing relative error when K/n tends to zero and gives the exponent one twelfth, while the report’s product-law potential gives the sharper exponent one ninth. The cap transfer in Section 6 uses the same information-preserving projection and restoration argument as the report, with an explicit normalization for high-cap raw operations. The necessity result and exact bounded-class lower family require the report’s separate lower-bound argument.
+The adaptation recovers vanishing relative error when $K/n$ tends to zero and gives the exponent one twelfth, while the report’s product-law potential gives the sharper exponent one ninth. The cap transfer in Section 6 uses the same information-preserving projection and restoration argument as the report, with an explicit normalization for high-cap raw operations. The necessity result and exact bounded-class lower family require the report’s separate lower-bound argument.

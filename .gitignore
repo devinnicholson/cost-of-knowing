@@ -8,6 +8,10 @@
 !/requirements-figures.txt
 !/artifact-manifest.json
 !/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/reproduce.yml
 !/docs/
 /docs/*
 !/docs/contribution.md
@@ -16,7 +20,12 @@
 !/docs/future-work.md
 !/docs/presentation.md
 !/scripts/
+/scripts/*
+!/scripts/reproduce.py
+!/scripts/verify.py
 !/tests/
+/tests/*
+!/tests/test_scheduling.py
 !/experiments/
 /experiments/*
 !/experiments/README.md
@@ -32,6 +41,23 @@
 !/exploratory/
 /exploratory/*
 !/exploratory/adaptive-testing/
+/exploratory/adaptive-testing/*
+!/exploratory/adaptive-testing/DIAGNOSTIC_PROTOCOL.md
+!/exploratory/adaptive-testing/FINDINGS.md
+!/exploratory/adaptive-testing/MODEL.md
+!/exploratory/adaptive-testing/README.md
+!/exploratory/adaptive-testing/SHA256SUMS.json
+!/exploratory/adaptive-testing/checks.json
+!/exploratory/adaptive-testing/diagnostic-results.json
+!/exploratory/adaptive-testing/diagnostic.py
+!/exploratory/adaptive-testing/environment.json
+!/exploratory/adaptive-testing/explain.py
+!/exploratory/adaptive-testing/manifest.json
+!/exploratory/adaptive-testing/protocol.json
+!/exploratory/adaptive-testing/results.json
+!/exploratory/adaptive-testing/study.py
+!/exploratory/adaptive-testing/verify.py
+!/exploratory/adaptive-testing/worked-decision.json
 
 # Manuscripts, recordings and generated runs are kept outside Git.
 *.tex
