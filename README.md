@@ -62,6 +62,14 @@ An [exact comparison](exploratory/adaptive-testing/FINDINGS.md) evaluated twenty
 
 [CITATION.cff](CITATION.cff) provides citation metadata for the research code. Please record the commit used when reproducing results.
 
+## How the project developed
+
+The Cost of Knowing began as an implementation project on randomized planning, asking when more simulation improves an agent's decision enough to justify the computation. The original experiments used small diagnosis and RockSample problems, where exact calculations could check the actions chosen by simulation. They compared independent simulations with simulations that share random draws, along with a stopping rule for deciding whether to keep sampling a proposed action.
+
+Those experiments exposed a limitation of estimating action values more accurately when the agent replans after receiving evidence. An action can score well under the policy used in simulation and have lower value under the policy followed during execution, so reducing sampling noise can make the planner more likely to choose it. This distinction was already known in rollout planning, and the implementation study examined how it appeared in these models. In the complete-episode comparisons, inexpensive controls remained competitive and the results didn't establish an expected reward gain from the shared simulations.
+
+The later theory work focused on paid sampling, which led to scheduling as a setting where the cost of learning enters the objective directly. Testing a job reveals information about its class while every unfinished job waits, and the same finite workload supplies both the observations and the jobs that must be completed. The resulting question was how much repetition across classes is needed for a learner to approach a scheduler that already knows the durations present in each class. The current theory and scheduling experiments developed around that question, with their relation to earlier methods described in the [contribution notes](docs/contribution.md).
+
 ## Continuing the research
 
 The next study will examine how much planning is useful when jobs have more than two possible durations and different execution caps. Small instances will have exact solutions, letting us measure how much completion cost remains above the optimum after short lookahead and how much computation deeper search needs to close that gap. The comparison will include completed and deferred pilots, updated posterior priorities and finite-population optimism, with the same prior information available to every method.
